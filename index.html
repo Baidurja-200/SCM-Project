@@ -1,0 +1,2430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Annapoorna — 100% Shuddh Chakki Atta | Direct-to-Consumer Fresh Milled Platform</title>
+    
+    <!-- Google Fonts: Cinzel, Playfair Display, Plus Jakarta Sans, Noto Serif Devanagari & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800;850&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css?v=12.6">
+    <!-- SVG Favicon with Bespoke Golden Wheat Crest -->
+    <link rel="icon" type="image/svg+xml" href="assets/annapoorna-emblem.svg">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <img src="assets/annapoorna-logo.svg" alt="Annapoorna Logo" class="loader-logo-img">
+            <div style="font-family:var(--font-hindi);color:var(--gold-bright);font-size:1.05rem;letter-spacing:1px;margin-top:4px;">शुद्ध चक्की आटा · आज का पीसा, आज का आटा</div>
+        </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="mobile-drawer-content">
+            <div class="drawer-header">
+                <img src="assets/annapoorna-logo.svg" alt="Annapoorna" style="height:44px;width:auto;">
+                <button class="drawer-close" id="drawerCloseBtn" aria-label="Close Navigation">&times;</button>
+            </div>
+            <div class="drawer-links">
+                <a href="#hero" class="drawer-link active">Home</a>
+                <a href="#purity-advantage" class="drawer-link">The 4-Step Freshness Promise</a>
+                <a href="#products" class="drawer-link">Our Product Range</a>
+                <a href="#wellness" class="drawer-link">Happy Tummy Wellness Hub</a>
+                <a href="#recipes" class="drawer-link">Annapoorna Kitchen Recipes</a>
+                <a href="#pipeline" class="drawer-link">5-Stage SCM Freshness Flow</a>
+                <a href="#strategy-qa" class="drawer-link">Strategy &amp; Core SCM Q&amp;A (6 Pillars)</a>
+                <a href="#strategy-qa" class="drawer-link">Decoupling Point Strategy</a>
+                <a href="#network" class="drawer-link">North India Network Map</a>
+                <a href="#dashboard" class="drawer-link">KPI Cockpit &amp; Simulator</a>
+                <a href="#risks" class="drawer-link">5x5 Risk Severity Matrix</a>
+                <a href="#design-lab" class="drawer-link">SCM Design Lab</a>
+                <a href="#credits" class="drawer-link">About Us (Group 4)</a>
+            </div>
+            <div style="margin-top:auto;padding-top:16px;border-top:1px solid #E5E7EB;display:flex;flex-direction:column;gap:10px;">
+                <button class="btn btn-primary" id="drawerOrderBtn" style="width:100%;">Order Fresh Atta</button>
+                <div style="font-size:0.75rem;color:#6B7280;text-align:center;">SCM Term 5 Group 4 Project</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== TOP NOTIFICATION STRIP & MAIN HEADER ==================== -->
+    <header id="siteHeader">
+        <!-- Top Announcement Bar -->
+        <div class="top-notice-strip">
+            <div class="top-strip-inner">
+                <div class="top-strip-left">
+                    <span class="strip-pill">100% PURE CHAKKI</span>
+                    <span class="top-strip-text">🌾 Milled-To-Order (&lt;38°C Cold Stone Grind) · NCR 48–72h · Other zones 3–5 business days</span>
+                </div>
+                <div class="top-strip-right">
+                    <span>Toll-Free: <strong>1800-ANNAPOORNA</strong></span>
+                    <div class="lang-switch">
+                        <span>EN</span> | <span>हिन्दी</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Sticky Navbar -->
+        <nav class="main-nav-bar" aria-label="Main Navigation">
+            <!-- Brand Master Logo -->
+            <a href="#hero" class="brand-logo-link" aria-label="Annapoorna Homepage">
+                <img src="assets/annapoorna-logo.svg" alt="Annapoorna — 100% Shuddh Chakki Atta" class="site-main-logo">
+            </a>
+
+            <!-- Navigation Links Matching Aashirvaad (Optimized for Laptop Widths) -->
+            <ul class="main-nav-links">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#purity-advantage" class="nav-link">Purity</a></li>
+                <li><a href="#products" class="nav-link">Our Range <span class="nav-badge-pill">4</span></a></li>
+                <li><a href="#wellness" class="nav-link">Happy Tummy</a></li>
+                <li><a href="#recipes" class="nav-link">Recipes</a></li>
+                <li><a href="#pipeline" class="nav-link">Freshness Flow</a></li>
+                <li><a href="#strategy-qa" class="nav-link">Strategy Q&amp;A <span class="nav-badge-pill">6</span></a></li>
+                <li><a href="#credits" class="nav-link">About Us</a></li>
+            </ul>
+
+            <!-- Header Action CTAs -->
+            <div class="nav-action-group">
+                <button class="btn-order-fresh" id="btnNavOrderFresh">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:16px;height:16px;"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                    <span>Order Fresh</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open Navigation Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content Flow -->
+    <main id="main">
+        <!-- ==================== GRAND HERO CAROUSEL SLIDER ==================== -->
+        <section id="hero" class="hero-slider-section">
+            <div class="hero-sun-glow"></div>
+            
+            <div class="container hero-slider-track">
+                <!-- Slide 1: 100% Shuddh Stone Chakki Atta -->
+                <div class="hero-slide active" data-slide="0">
+                    <div class="hero-grid">
+                        <div class="hero-text-block">
+                            <div class="hero-badge-tag">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px;"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <span>Stone-Chakki Fresh Atta · 0% Maida Guarantee</span>
+                            </div>
+
+                            <h1 class="hero-title-main">
+                                Milled Today.<br>
+                                <span class="gold-gradient-text">At Your Door</span><br>
+                                Tomorrow.
+                            </h1>
+
+                            <span class="hero-hindi-mantra">आज का पीसा, आज का आटा · शुद्धता का विश्वास</span>
+
+                            <p class="hero-description-lead">
+                                Standard packaged atta sits inside distributor godowns and supermarket shelves for 4 to 8 weeks. <strong>Annapoorna disrupts the entire supply chain:</strong> we store raw grain in silos, mill small batches on slow cold emery stone chakkis upon order, and deliver to your kitchen within 48–72 hours.
+                            </p>
+
+                            <div class="hero-cta-group">
+                                <a href="#purity-advantage" class="btn btn-primary">
+                                    <span>Explore 4-Step Promise</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:16px;height:16px;"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                                </a>
+                                <a href="#products" class="btn btn-secondary">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;color:var(--gold-dark);"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+                                    <span>Explore Our Range</span>
+                                </a>
+                            </div>
+
+                            <div class="hero-stats-band">
+                                <div class="h-stat-tile">
+                                    <span class="h-stat-val">&lt; 72h</span>
+                                    <span class="h-stat-lbl">Mill Stone to Doorstep</span>
+                                </div>
+                                <div class="h-stat-tile">
+                                    <span class="h-stat-val">0</span>
+                                    <span class="h-stat-lbl">Godown Aging / Buffers</span>
+                                </div>
+                                <div class="h-stat-tile">
+                                    <span class="h-stat-val">100%</span>
+                                    <span class="h-stat-lbl">Sharbati Whole Wheat</span>
+                                </div>
+                                <div class="h-stat-tile">
+                                    <span class="h-stat-val">72%</span>
+                                    <span class="h-stat-lbl">Water Hydration Index</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Hero Right Packaging Lineup Card -->
+                        <div class="hero-visual-card">
+                            <div class="hero-lineup-frame" data-focus="all">
+                                <img src="assets/hero-lineup.jpg" alt="Annapoorna All 4 Varieties FMCG Lineup (Multigrain, Classic Chakki, Low-GI, Millet Mix)" loading="eager">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2: The 4-Step Freshness Advantage -->
+                <div class="hero-slide" data-slide="1">
+                    <div class="hero-grid">
+                        <div class="hero-text-block">
+                            <div class="hero-badge-tag">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                                <span>The 4-Step Purity Advantage · Gold Standard</span>
+                            </div>
+
+                            <h1 class="hero-title-main">
+                                The Promise of<br>
+                                <span class="gold-gradient-text">100% Purity</span><br>
+                                In Every Roti.
+                            </h1>
+
+                            <span class="hero-hindi-mantra">खेतों से चुनकर, ठंडी चक्की में पिसकर, आपकी रसोई तक</span>
+
+                            <p class="hero-description-lead">
+                                Modeled after the benchmark set by India's most trusted staple brands: handpicked heavy grains from Punjab mandis, rigorous 3-stage aspirator cleaning, authentic slow emery stone grinding strictly below 38°C, and nitrogen-flushed EVOH packaging.
+                            </p>
+
+                            <div class="hero-cta-group">
+                                <a href="#purity-advantage" class="btn btn-primary">
+                                    <span>Discover The 4 Steps</span>
+                                </a>
+                                <a href="#pipeline" class="btn btn-secondary">
+                                    <span>View Supply Chain Flow</span>
+                                </a>
+                            </div>
+
+                            <div class="hero-stats-band">
+                                <div class="h-stat-tile">
+                                    <span class="h-stat-val">&gt; 78 kg/hL</span>
+                                    <span class="h-stat-lbl">Golden Grain Test Weight</span>
+                                </div>
+                                <div class="h-stat-tile">
+                                    <span class="h-stat-val">&lt; 38°C</span>
+                                    <span class="h-stat-lbl">Cold Grinding Temperature</span>
+                                </div>
+                                <div class="h-stat-tile">
+                                    <span class="h-stat-val">&lt; 0.2%</span>
+                                    <span class="h-stat-lbl">Nitrogen Flush Headspace O₂</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="hero-visual-card">
+                            <div class="hero-lineup-frame" data-focus="product">
+                                <img src="assets/pipeline-freshness-02-milling.jpg" alt="Fresh whole wheat flour being stone-milled at the Baddi chakki" loading="eager" decoding="async">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3: Farm-to-Fork Traceability -->
+                <div class="hero-slide" data-slide="2">
+                    <div class="hero-grid">
+                        <div class="hero-text-block">
+                            <div class="hero-badge-tag">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px;"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+                                <span>GS1 Serialized Digital Farm Passport</span>
+                            </div>
+
+                            <h1 class="hero-title-main">
+                                Know Exactly<br>
+                                <span class="gold-gradient-text">When Your Atta</span><br>
+                                Was Milled.
+                            </h1>
+
+                            <span class="hero-hindi-mantra">क्यूआर कोड स्कैन करें · मंडी से थाली तक की यात्रा देखें</span>
+
+                            <p class="hero-description-lead">
+                                Scan the unique serialized QR code printed on your pack to view the exact harvest mandi lot in Khanna, the grinding stone temperature at Baddi, the overnight line-haul truck telematics, and the elapsed hours from stone to your doorstep.
+                            </p>
+
+                            <div class="hero-cta-group">
+                                <button class="btn btn-primary" id="btnHeroQrPassport">
+                                    <span>Simulate Live QR Passport Scan</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;"><polyline points="9 18 15 12 9 6"/></svg>
+                                </button>
+                                <a href="#network" class="btn btn-secondary">
+                                    <span>Inspect Network Map</span>
+                                </a>
+                            </div>
+
+                            <div class="hero-stats-band">
+                                <div class="h-stat-tile">
+                                    <span class="h-stat-val">100%</span>
+                                    <span class="h-stat-lbl">Serialized QR Batch Tracking</span>
+                                </div>
+                                <div class="h-stat-tile">
+                                    <span class="h-stat-val">34h 18m</span>
+                                    <span class="h-stat-lbl">Average Elapsed Mill-to-Door</span>
+                                </div>
+                                <div class="h-stat-tile">
+                                    <span class="h-stat-val">0%</span>
+                                    <span class="h-stat-lbl">Chemical Preservatives</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="hero-visual-card">
+                            <div class="hero-lineup-frame" data-focus="product">
+                                <img src="assets/pipeline-freshness-01-sourcing.jpg" alt="Wheat growers and an inspector checking the grain lot at a North Indian mandi" loading="eager" decoding="async">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide Indicators -->
+            <div class="hero-carousel-controls" role="tablist" aria-label="Hero Highlights Carousel">
+                <button class="hero-dot-btn active" data-slide="0" aria-label="Slide 1: All 4 Varieties Portfolio Lineup">
+                    <span class="dot-indicator"></span>
+                    <span class="dot-text">All 4 Varieties</span>
+                </button>
+                <button class="hero-dot-btn" data-slide="1" aria-label="Slide 2: The 4-Step Freshness Advantage">
+                    <span class="dot-indicator"></span>
+                    <span class="dot-text">4-Step Freshness</span>
+                </button>
+                <button class="hero-dot-btn" data-slide="2" aria-label="Slide 3: Farm-to-Fork Traceability">
+                    <span class="dot-indicator"></span>
+                    <span class="dot-text">Traceability</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- ==================== AASHIRVAAD 4-STEP PURITY ADVANTAGE ==================== -->
+        <section id="purity-advantage" class="section purity-advantage-section">
+            <div class="container">
+                <div class="section-meta reveal-on-scroll">
+                    <span class="eyebrow-pill">The Gold Standard of Purity</span>
+                    <h2 class="section-title">The 4-Step Freshness Advantage</h2>
+                    <p class="section-subtitle">
+                        Just like Aashirvaad's celebrated 4-step process, Annapoorna follows an uncompromised farm-to-fork purity regimen that ensures every roti is wholesome, aromatic, and stays soft for over 8 hours.
+                    </p>
+                </div>
+
+                <div class="purity-grid reveal-on-scroll">
+                    <!-- Step 1 -->
+                    <div class="purity-card">
+                        <span class="purity-step-badge">01</span>
+                        <div class="purity-icon-wrap"><img src="assets/pipeline-stage-01-sourcing.jpg" alt="Golden wheat inspected at harvest" loading="lazy" decoding="async"></div>
+                        <h3>Handpicked Golden Grains</h3>
+                        <p>Sourced directly from audited farmer producer organisations across Punjab and Haryana. Each grain lot undergoes laboratory testing for heavy hectolitre weight (>78 kg/hL) and optimal amber hardness.</p>
+                        <span class="purity-tag">✔ 100% Mandi Grade</span>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="purity-card">
+                        <span class="purity-step-badge">02</span>
+                        <div class="purity-icon-wrap"><img src="assets/quality-lab.jpg" alt="Grain quality checked with precision tools" loading="lazy" decoding="async"></div>
+                        <h3>3-Stage Intensive Cleaning</h3>
+                        <p>Unground wheat passes through multi-deck aspirators, high-speed destoners, and neodymium magnetic separators to eliminate 100% of dust, stones, husk, and impurities before milling.</p>
+                        <span class="purity-tag">✔ 0% Impurities & Dust</span>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="purity-card">
+                        <span class="purity-step-badge">03</span>
+                        <div class="purity-icon-wrap"><img src="assets/pipeline-stage-02-milling.jpg" alt="Fresh flour leaving a traditional stone chakki" loading="lazy" decoding="async"></div>
+                        <h3>Cold Emery Chakki Grinding</h3>
+                        <p>Traditional slow emery stone chakkis operating strictly below 38°C preserve heat-sensitive wheat germ oils, vitamin E, and natural bran fibres that roller mills strip away.</p>
+                        <span class="purity-tag">✔ Cold Stone &lt;38°C</span>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="purity-card">
+                        <span class="purity-step-badge">04</span>
+                        <div class="purity-icon-wrap"><img src="assets/pipeline-stage-03-packaging.jpg" alt="Food-grade flour pouches sealed on a hygienic line" loading="lazy" decoding="async"></div>
+                        <h3>Contactless EVOH Packaging</h3>
+                        <p>Pouched directly from the mill chute within 120 minutes. Food-grade nitrogen displacement reduces headspace oxygen below 0.2%, sealing in freshness without chemical preservatives.</p>
+                        <span class="purity-tag">✔ Nitrogen Aroma Sealed</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PRODUCT PACKAGING SHOWCASE ==================== -->
+        <section id="products" class="section">
+            <div class="container">
+                <div class="section-meta reveal-on-scroll">
+                    <span class="eyebrow-pill pill-gold">Commercial FMCG Portfolio</span>
+                    <h2 class="section-title">Our Freshness-Sealed Atta Range</h2>
+                    <p class="section-subtitle">
+                        100% whole grain stone-ground flours packed in airtight EVOH hermetic barrier pouches. Select a 1 kg, 5 kg, or 10 kg pack to view its package details and instant pricing.
+                    </p>
+                </div>
+
+                <div class="packaging-hero-stage reveal-on-scroll">
+                    <div class="pkg-stage-grid">
+                        <!-- Variant Selector Nav -->
+                        <div class="variant-selector-nav">
+                            <button class="v-pill-btn active" data-variant="classic">
+                                <span class="v-color-dot" style="background:#C8102E;"></span>
+                                <div>
+                                    <strong>Classic Chakki Atta</strong>
+                                    <small>100% Sharbati Whole Wheat · Bestseller</small>
+                                </div>
+                            </button>
+                            <button class="v-pill-btn" data-variant="multigrain">
+                                <span class="v-color-dot" style="background:#2D5016;"></span>
+                                <div>
+                                    <strong>Sampoorna Multigrain</strong>
+                                    <small>5 Grains Blend (Wheat + Chana + Millets)</small>
+                                </div>
+                            </button>
+                            <button class="v-pill-btn" data-variant="lowgi">
+                                <span class="v-color-dot" style="background:#1B4D6E;"></span>
+                                <div>
+                                    <strong>Low-GI Care Atta</strong>
+                                    <small>Roasted Chana + Barley + Methi Formula</small>
+                                </div>
+                            </button>
+                            <button class="v-pill-btn" data-variant="millet">
+                                <span class="v-color-dot" style="background:#8B4513;"></span>
+                                <div>
+                                    <strong>Millet Mix Atta</strong>
+                                    <small>Bajra · Jowar · Ragi Ancient Grains</small>
+                                </div>
+                            </button>
+                        </div>
+
+                        <!-- Scaled Product Packaging Showcase with Dynamic Pack Sizes -->
+                        <div class="pack-render-display">
+                            <div class="render-img-frame size-5kg" id="packFrame">
+                                <!-- Dynamic Pack Weight Badge -->
+                                <div class="pack-weight-pill" id="packWeightBadge">
+                                    <span class="pwp-dot"></span>
+                                    <span id="packWeightText">5 kg Family Pack · Standard Bestseller</span>
+                                </div>
+
+                                <div class="pack-img-stage" id="packImgStage">
+                                    <div class="pack-cutout-shell" id="packCutoutShell" role="img" aria-label="Annapoorna atta pouch front packaging preview">
+                                        <img src="assets/product-red-cutout.webp" alt="Annapoorna Classic Chakki Atta pouch, 5 kg front packaging" id="mainPackImg" data-variant="classic" loading="lazy" decoding="async" draggable="false">
+                                        <span class="pack-print-weight" id="packPrintWeight">5 kg</span>
+                                    </div>
+                                    <!-- Expanding floor contact shadow -->
+                                    <div class="pack-floor-shadow" id="packFloorShadow"></div>
+                                </div>
+
+                                <!-- Dynamic Size & Serving Specs -->
+                                <div class="pack-dimension-pill" id="packDimensions">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:12px;height:12px;color:var(--gold-dark);"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+                                    <span id="packDimText">Approx 36 × 22 cm · Yields 45–50 Soft Rotis</span>
+                                </div>
+                            </div>
+
+                            <div class="pack-size-row">
+                                <span style="font-size:0.82rem;color:var(--text-primary);font-weight:750;">Select Pack Size:</span>
+                                <div class="size-btn-group" role="group" aria-label="Select Package Size">
+                                    <button class="size-btn" data-size="1" title="Select 1 kg Trial Pack">
+                                        <span class="sb-weight">1 kg</span>
+                                        <span class="sb-label">Trial Pack</span>
+                                    </button>
+                                    <button class="size-btn active" data-size="5" title="Select 5 kg Standard Family Pack">
+                                        <span class="sb-weight">5 kg</span>
+                                        <span class="sb-label">Family (Popular)</span>
+                                    </button>
+                                    <button class="size-btn" data-size="10" title="Select 10 kg Jumbo Monthly Pack">
+                                        <span class="sb-weight">10 kg</span>
+                                        <span class="sb-label">Jumbo Monthly</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Specs & Nutrition Panel -->
+                        <div class="pack-specs-panel">
+                            <span class="psp-category-badge" id="pspCategory">Whole Wheat Atta</span>
+                            <h3 id="pspHeading">Annapoorna Classic Chakki Atta</h3>
+                            <p class="psp-desc" id="pspDesc">Stone-ground from high-protein Sharbati and amber-hard wheat grains sourced from Khanna & Karnal. 100% whole grain with natural bran and germ intact.</p>
+
+                            <div class="psp-price-tile">
+                                <div>
+                                    <span class="psp-price-num" id="pspPrice">₹ 345</span>
+                                    <span class="psp-price-lbl" id="pspPriceUnit">5 kg pack (₹ 69 / kg)</span>
+                                </div>
+                                <span class="freshness-pill">NCR delivery · 48–72h</span>
+                            </div>
+
+                            <div class="nutrition-micro-grid">
+                                <div class="nutri-box"><span>Energy:</span><strong id="nutriEnergy">365 kcal</strong></div>
+                                <div class="nutri-box"><span>Protein:</span><strong id="nutriProtein">12.1 g</strong></div>
+                                <div class="nutri-box"><span>Dietary Fibre:</span><strong id="nutriFibre">11.4 g</strong></div>
+                                <div class="nutri-box"><span>Total Fat:</span><strong id="nutriFat">1.8 g</strong></div>
+                            </div>
+
+                            <div style="display:flex;flex-direction:column;gap:10px;margin-top:20px;">
+                                <button class="btn btn-primary" id="btnOrderVariant" style="width:100%;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:18px;height:18px;"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                                    <span>Subscribe &amp; Order This Pack</span>
+                                </button>
+
+                                <button class="btn-verify-qr" id="btnOpenQrPassport">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;display:inline-block;vertical-align:middle;margin-right:6px;"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+                                    <span>Scan Live Farm-to-Fork QR Passport</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== "HAPPY TUMMY" WELLNESS HUB & FIBRE CALCULATOR ==================== -->
+        <section id="wellness" class="section wellness-section">
+            <div class="container">
+                <div class="section-meta reveal-on-scroll">
+                    <span class="eyebrow-pill">Aashirvaad-Inspired Nutrition Corner</span>
+                    <h2 class="section-title">The "Happy Tummy" Wellness Hub</h2>
+                    <p class="section-subtitle">
+                        Calculate your family's daily dietary fibre intake and discover the digestive difference between freshly stone-milled whole wheat vs commercial roller-milled flour.
+                    </p>
+                </div>
+
+                <div class="wellness-grid reveal-on-scroll">
+                    <!-- Calculator Inputs -->
+                    <div class="wellness-calc-card">
+                        <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
+                            <span class="purity-step-badge" style="position:static;font-size:1.1rem;color:var(--red-brand);">FIBRE CHECK</span>
+                            <h3 style="margin:0;font-family:var(--font-heading);font-size:1.35rem;font-weight:800;">Daily Dietary Fibre Calculator</h3>
+                        </div>
+                        <p style="margin:0;color:var(--text-secondary);font-size:0.88rem;">Based on Indian Council of Medical Research (ICMR) & National Institute of Nutrition (NIN) guidelines.</p>
+
+                        <div class="calc-field-group">
+                            <!-- Field 1: Family Size -->
+                            <div class="calc-field">
+                                <div class="calc-label-row">
+                                    <span>Family Size:</span>
+                                    <span class="calc-val-pill" id="familySizeVal">4 Members</span>
+                                </div>
+                                <input type="range" id="familySizeSlider" min="1" max="6" value="4" class="calc-slider">
+                            </div>
+
+                            <!-- Field 2: Rotis per person -->
+                            <div class="calc-field">
+                                <div class="calc-label-row">
+                                    <span>Daily Rotis per Person:</span>
+                                    <span class="calc-val-pill" id="rotisPerDayVal">4 Rotis / person</span>
+                                </div>
+                                <input type="range" id="rotisPerDaySlider" min="1" max="6" value="4" class="calc-slider">
+                            </div>
+
+                            <!-- Field 3: Atta Type Selection -->
+                            <div class="calc-field">
+                                <span style="font-weight:700;font-size:0.88rem;">Select Your Current Daily Flour:</span>
+                                <div class="atta-type-radios">
+                                    <div class="radio-tile active" data-fibre="11.4" data-protein="12.1">
+                                        <strong>Annapoorna Whole Wheat</strong>
+                                        <small>11.4g Fibre / 100g (100% Chakki)</small>
+                                    </div>
+                                    <div class="radio-tile" data-fibre="14.2" data-protein="14.5">
+                                        <strong>Annapoorna Multigrain</strong>
+                                        <small>14.2g Fibre / 100g (5 Grains)</small>
+                                    </div>
+                                    <div class="radio-tile" data-fibre="6.5" data-protein="9.8">
+                                        <strong>Standard Supermarket Atta</strong>
+                                        <small>6.5g Fibre / 100g (Industrial Mill)</small>
+                                    </div>
+                                    <div class="radio-tile" data-fibre="2.1" data-protein="8.2">
+                                        <strong>Refined Bakery Maida</strong>
+                                        <small>2.1g Fibre / 100g (Zero Bran)</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Hydration Science Comparison Card -->
+                        <div class="hydration-science-card">
+                            <div class="hydration-card-heading">
+                                <div>
+                                    <span class="hydration-eyebrow">WATER ABSORPTION COMPARISON</span>
+                                    <h4>Why Annapoorna Rotis Stay Soft For 8+ Hours</h4>
+                                </div>
+                                <span class="hydration-difference">+20<small>percentage points</small></span>
+                            </div>
+                            <p class="hydration-card-copy">Cold emery stone grinding (&lt;38°C) helps protect wheat starch granules from excess heat, supporting higher water absorption and a softer dough.</p>
+                            <div class="hydration-comparison" role="img" aria-label="Illustrative water absorption comparison: conventional roller mill 52 percent, Annapoorna cold chakki 72 percent">
+                                <div class="hydration-comparison-row">
+                                    <div class="hydration-comparison-label"><span>Conventional roller mill</span><strong>52%</strong></div>
+                                    <div class="hydration-bar-track"><span class="hydration-bar-fill hydration-bar-standard" style="--bar-value:52%"></span></div>
+                                </div>
+                                <div class="hydration-comparison-row is-featured">
+                                    <div class="hydration-comparison-label"><span>Annapoorna cold chakki</span><strong>72%</strong></div>
+                                    <div class="hydration-bar-track"><span class="hydration-bar-fill hydration-bar-annapoorna" style="--bar-value:72%"></span></div>
+                                </div>
+                            </div>
+                            <div class="hydration-softness-note"><span aria-hidden="true">✦</span> Rotis stay velvety-soft for 8+ hours <small>Annapoorna Cold Chakki Standard</small></div>
+                        </div>
+                    </div>
+
+                    <!-- Calculator Output HUD -->
+                    <div class="wellness-output-hud">
+                        <div class="hud-score-card">
+                            <span class="hud-score-lbl">Daily Fibre Delivered Per Person</span>
+                            <div class="hud-score-num" id="totalFibreOutput">16.0g</div>
+                            <div style="font-size:0.9rem;color:rgba(255,255,255,0.85);">
+                                Target: <strong>30.0g / day</strong> (ICMR RDA)
+                            </div>
+                            <div class="hud-score-status" id="gutHealthStatus">
+                                ✔ Good Fibre Intake (Near Optimal)
+                            </div>
+                        </div>
+
+                        <div class="hud-metrics-grid">
+                            <div class="hud-metric-tile">
+                                <span>% OF DAILY RDA</span>
+                                <strong id="rdaPercentOutput">53%</strong>
+                                <small>From daily rotis alone</small>
+                            </div>
+                            <div class="hud-metric-tile">
+                                <span>PROTEIN INTAKE</span>
+                                <strong id="proteinOutput">16.9g</strong>
+                                <small>High-protein Sharbati wheat</small>
+                            </div>
+                            <div class="hud-metric-tile" style="grid-column: span 2;">
+                                <span>DIGESTION TRANSIT QUALITY</span>
+                                <strong id="digestionScore" style="font-size:1.15rem;color:var(--green-fresh);">Optimal (Natural Wheat Bran)</strong>
+                                <small>Promotes healthy prebiotic gut flora and smooth digestive transit</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== ANNAPOORNA KITCHEN: MASTER RECIPES ==================== -->
+        <section id="recipes" class="section recipes-section">
+            <div class="container">
+                <div class="section-meta reveal-on-scroll">
+                    <span class="eyebrow-pill pill-gold">Culinary Inspirations</span>
+                    <h2 class="section-title">Annapoorna Kitchen: Master Recipes</h2>
+                    <p class="section-subtitle">
+                        From ballooning phulkas to crispy multi-folded laccha parathas and ancient millet theplas, explore chef-crafted recipes that bring out the true flavor of fresh-ground wheat.
+                    </p>
+                </div>
+
+                <div class="recipes-grid reveal-on-scroll">
+                    <!-- Recipe 1: Traditional Phulka -->
+                    <div class="recipe-card">
+                        <div class="recipe-thumb-wrap">
+                            <img src="assets/recipe-phulka.jpg" alt="Freshly cooked puffed phulka roti" loading="lazy" decoding="async">
+                            <span class="recipe-badge-time">15 Mins</span>
+                            <span class="recipe-badge-diff">Beginner</span>
+                        </div>
+                        <div class="recipe-body">
+                            <h3>Traditional Puffed Phulka</h3>
+                            <p>Ball-like puffed rotis that stay soft, fragrant, and velvety for hours without becoming rubbery.</p>
+                            <div class="recipe-meta-row">
+                                <span>Classic Chakki Atta</span>
+                                <button class="btn-view-recipe" data-recipe="phulka">View Recipe & Method</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recipe 2: Dhaba Laccha Paratha -->
+                    <div class="recipe-card">
+                        <div class="recipe-thumb-wrap">
+                            <img src="assets/recipe-laccha.jpg" alt="Golden layered laccha paratha served hot" loading="lazy" decoding="async">
+                            <span class="recipe-badge-time">25 Mins</span>
+                            <span class="recipe-badge-diff">Intermediate</span>
+                        </div>
+                        <div class="recipe-body">
+                            <h3>Dhaba Laccha Paratha</h3>
+                            <p>Crispy concentric ring folds roasted with pure desi cow ghee and lightly spiced with crushed ajwain.</p>
+                            <div class="recipe-meta-row">
+                                <span>Classic Chakki Atta</span>
+                                <button class="btn-view-recipe" data-recipe="laccha">View Recipe & Method</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recipe 3: Multigrain Missi Roti -->
+                    <div class="recipe-card">
+                        <div class="recipe-thumb-wrap">
+                            <img src="assets/recipe-missi.jpg" alt="Multigrain Missi Roti" loading="lazy">
+                            <span class="recipe-badge-time">20 Mins</span>
+                            <span class="recipe-badge-diff">Healthy</span>
+                        </div>
+                        <div class="recipe-body">
+                            <h3>Multigrain Missi Roti</h3>
+                            <p>Spiced Punjabi flatbread infused with roasted chana, oats, kasuri methi, and finely diced sweet onions.</p>
+                            <div class="recipe-meta-row">
+                                <span>Sampoorna Multigrain</span>
+                                <button class="btn-view-recipe" data-recipe="missi">View Recipe & Method</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recipe 4: Low-GI Methi Thepla -->
+                    <div class="recipe-card">
+                        <div class="recipe-thumb-wrap">
+                            <img src="assets/recipe-thepla.jpg" alt="Low-GI Methi Thepla" loading="lazy">
+                            <span class="recipe-badge-time">20 Mins</span>
+                            <span class="recipe-badge-diff">Diabetic Friendly</span>
+                        </div>
+                        <div class="recipe-body">
+                            <h3>Low-GI Care Methi Thepla</h3>
+                            <p>Slow-glucose release flatbread made with barley, chana, and fresh fenugreek. Perfect for diabetic families.</p>
+                            <div class="recipe-meta-row">
+                                <span>Low-GI Care Atta</span>
+                                <button class="btn-view-recipe" data-recipe="lowgi">View Recipe & Method</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recipe 5: Ancient Millet Bhakri -->
+                    <div class="recipe-card">
+                        <div class="recipe-thumb-wrap">
+                            <img src="assets/recipe-bhakri.jpg" alt="Ancient Millet Bhakri" loading="lazy">
+                            <span class="recipe-badge-time">25 Mins</span>
+                            <span class="recipe-badge-diff">Ancient Grains</span>
+                        </div>
+                        <div class="recipe-body">
+                            <h3>Ancient Millet Bhakri</h3>
+                            <p>Rustic village-style bhakri packed with iron-rich bajra, jowar, and ragi with toasted white sesame seeds.</p>
+                            <div class="recipe-meta-row">
+                                <span>Millet Mix Atta</span>
+                                <button class="btn-view-recipe" data-recipe="millet">View Recipe & Method</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recipe 6: Sharbati Atta Halwa -->
+                    <div class="recipe-card">
+                        <div class="recipe-thumb-wrap">
+                            <img src="assets/recipe-halwa.jpg" alt="Sharbati Atta Halwa (Kada Prashad)" loading="lazy">
+                            <span class="recipe-badge-time">20 Mins</span>
+                            <span class="recipe-badge-diff">Festive Sweet</span>
+                        </div>
+                        <div class="recipe-body">
+                            <h3>Sharbati Atta Halwa (Kada Prashad)</h3>
+                            <p>Rich golden dessert roasted slowly in equal proportions of desi ghee, whole wheat atta, and raw cane sugar.</p>
+                            <div class="recipe-meta-row">
+                                <span>Classic Chakki Atta</span>
+                                <button class="btn-view-recipe" data-recipe="halwa">View Recipe & Method</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 5-STAGE SUPPLY CHAIN FLOW ==================== -->
+        <section id="pipeline" class="section">
+            <div class="container">
+                <div class="section-meta reveal-on-scroll">
+                    <span class="eyebrow-pill">Interactive Process Architecture</span>
+                    <h2 class="section-title">The 5-Stage Freshness Pipeline</h2>
+                    <p class="section-subtitle">Click any step or activate auto-play to trace how unground golden wheat in Punjab transforms into stone-ground flour on your kitchen counter within 72 hours.</p>
+                </div>
+
+                <div class="pipeline-showcase-box reveal-on-scroll">
+                    <div class="pipeline-flow-track" id="pipelineFlowTrack">
+                        <div class="p-step-node" data-step="1" role="button" tabindex="0" aria-pressed="false">
+                            <span class="ps-badge">01</span>
+                            <span class="ps-title">Mandi Sourcing</span>
+                            <span class="ps-time">T - 60 Days</span>
+                        </div>
+                        <div class="p-step-node active" data-step="2" role="button" tabindex="0" aria-pressed="true" aria-current="step">
+                            <span class="ps-badge">02</span>
+                            <span class="ps-title">Chakki Milling</span>
+                            <span class="ps-time">Hour 0 (MTO)</span>
+                        </div>
+                        <div class="p-step-node" data-step="3" role="button" tabindex="0" aria-pressed="false">
+                            <span class="ps-badge">03</span>
+                            <span class="ps-title">Barrier Pouching</span>
+                            <span class="ps-time">Hour +2</span>
+                        </div>
+                        <div class="p-step-node" data-step="4" role="button" tabindex="0" aria-pressed="false">
+                            <span class="ps-badge">04</span>
+                            <span class="ps-title">Overnight Line-Haul</span>
+                            <span class="ps-time">Hour +6</span>
+                        </div>
+                        <div class="p-step-node" data-step="5" role="button" tabindex="0" aria-pressed="false">
+                            <span class="ps-badge">05</span>
+                            <span class="ps-title">Doorstep Drop</span>
+                            <span class="ps-time">&lt; 72 Hours</span>
+                        </div>
+                    </div>
+
+                    <div class="pipeline-stage-theater">
+                        <div class="theater-blueprint">
+                            <div>
+                                <span class="theater-step-tag" id="theaterStepTag">Stage 02 of 05 · Cold Stone Grinding</span>
+                                <h3 class="theater-headline" id="theaterHeadline">Make-to-Order Cold Stone Chakki Milling</h3>
+                                <p class="theater-subhead" id="theaterSubhead">Slow emery stone chakkis operate strictly below 38°C to safeguard heat-sensitive wheat germ oils and vital gluten proteins.</p>
+                                <p class="theater-desc" id="theaterDesc">Unlike high-speed industrial steel roller mills that strip away the nutrient-rich germ and bran, Annapoorna uses authentic emery stone chakkis running at low RPM. Two daily shifts are scheduled strictly against confirmed mobile app subscriptions to prevent finished flour buildup, eliminating the 4–8 week warehouse aging typical of conventional FMCG supply chains.</p>
+                                
+                                <div class="theater-kpi-grid">
+                                    <div class="t-kpi-cell">
+                                        <span>Operating Temp:</span>
+                                        <strong id="tkpi1">&lt; 38°C (Cold Grind)</strong>
+                                    </div>
+                                    <div class="t-kpi-cell">
+                                        <span>Daily Milling Run:</span>
+                                        <strong id="tkpi2">18.5 Metric Tonnes</strong>
+                                    </div>
+                                    <div class="t-kpi-cell">
+                                        <span>Moisture Tempering:</span>
+                                        <strong id="tkpi3">10.4% Moisture Gate</strong>
+                                    </div>
+                                    <div class="t-kpi-cell">
+                                        <span>Finished Goods Buffer:</span>
+                                        <strong id="tkpi4">&lt; 12 Hours Storage</strong>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="theater-controls-row">
+                                <button class="t-btn-nav" id="btnPrevStage">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><polyline points="15 18 9 12 15 6"/></svg>
+                                    <span>Previous Stage</span>
+                                </button>
+                                <button class="t-btn-nav btn-autoplay" id="btnAutoPlayPipeline">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                                    <span id="autoPlayText">Auto-Play Flow</span>
+                                </button>
+                                <button class="t-btn-nav" id="btnNextStage">
+                                    <span>Next Stage</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><polyline points="9 18 15 12 9 6"/></svg>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="theater-visual-box" id="theaterVisualBox" aria-label="Animated freshness pipeline stage graphic">
+                            <div class="theater-scene-header" aria-hidden="true">
+                                <strong id="theaterSceneCounter">STAGE 02 / 05</strong>
+                            </div>
+                            <div class="theater-scene-canvas" id="theaterSceneCanvas" aria-live="polite" aria-atomic="true">
+                                <!-- Stage illustration injected by JavaScript -->
+                            </div>
+                            <div class="theater-scene-footer" aria-hidden="true">
+                                <span id="theaterSceneStatus">LOW-TEMP GRIND ACTIVE</span>
+                                <div class="scene-progress-track"><i id="theaterSceneProgress"></i></div>
+                                <span>72H FRESHNESS WINDOW</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+
+
+        <!-- ==================== STRATEGY & CORE SCM Q&A (6 PILLARS) ==================== -->
+        <section id="strategy-qa" data-alias="strategy" class="section strategy-qa-section">
+            <div class="container">
+                <div class="section-meta reveal-on-scroll">
+                    <span class="eyebrow-pill pill-gold">Academic SCM Review Rubric</span>
+                    <h2 class="section-title">Core Supply Chain &amp; Business Strategy Q&amp;A</h2>
+                    <p class="section-subtitle">Comprehensive answers to the 6 fundamental SCM strategic components mandated for the group evaluation.</p>
+                </div>
+
+                <div class="sqa-container reveal-on-scroll">
+                    <!-- Tab Navigation Buttons -->
+                    <div class="sqa-tabs-nav" role="tablist" aria-label="Strategy & SCM Questions">
+                        <button class="sqa-tab-btn active" data-tab="sqa-tab-1" role="tab" aria-selected="true">
+                            <span class="tab-num">1</span>
+                            <span>Business Strategy</span>
+                        </button>
+                        <button class="sqa-tab-btn" data-tab="sqa-tab-2" role="tab" aria-selected="false">
+                            <span class="tab-num">2</span>
+                            <span>Competitive Strategy</span>
+                        </button>
+                        <button class="sqa-tab-btn" data-tab="sqa-tab-3" role="tab" aria-selected="false">
+                            <span class="tab-num">3</span>
+                            <span>Supply Chain Strategy</span>
+                        </button>
+                        <button class="sqa-tab-btn" data-tab="sqa-tab-4" role="tab" aria-selected="false">
+                            <span class="tab-num">4</span>
+                            <span>SC Capabilities</span>
+                        </button>
+                        <button class="sqa-tab-btn" data-tab="sqa-tab-5" role="tab" aria-selected="false">
+                            <span class="tab-num">5</span>
+                            <span>Network Structure</span>
+                        </button>
+                        <button class="sqa-tab-btn" data-tab="sqa-tab-6" role="tab" aria-selected="false">
+                            <span class="tab-num">6</span>
+                            <span>Planning Horizon</span>
+                        </button>
+                    </div>
+
+                    <!-- TAB 1: Business Strategy -->
+                    <div class="sqa-tab-pane active" id="sqa-tab-1" role="tabpanel">
+                        <div class="sqa-question-banner">
+                            <div class="sqa-q-label">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px;"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                                <span>Academic Rubric Component 1 · Business Strategy</span>
+                            </div>
+                            <h3 class="sqa-q-text">What does the brand sell? Who are its customers? How does its business model generate revenue?</h3>
+                        </div>
+
+                        <div class="sqa-content-grid">
+                            <div class="sqa-card">
+                                <div class="sqa-card-header">
+                                    <div class="sqa-card-icon icon-gold">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                                    </div>
+                                    <h4>What Does the Brand Sell?</h4>
+                                </div>
+                                <p>Annapoorna sells <strong>premium, freshly milled whole-wheat flours (Atta)</strong> produced via traditional slow cold-stone chakki milling (&lt;38°C) and delivered directly to consumers in under 72 hours.</p>
+                                <ul class="sqa-card-list">
+                                    <li><span class="bullet">✔</span> <strong>4 Curated Blends:</strong> 100% Shuddh Chakki Atta, Multigrain 9-Grain Wellness, Sugar-Release Control (Diabetic Low-GI), and Organic MP Sharbati Gold.</li>
+                                    <li><span class="bullet">✔</span> <strong>Living Wheat Germ &amp; Bran:</strong> Cold-milling preserves heat-sensitive Vitamin E, carotenoids, and natural dietary fiber (11.4g–14.8g per 100g).</li>
+                                    <li><span class="bullet">✔</span> <strong>100% Clean Label:</strong> Zero preservatives, zero chemical bleaching (benzoyl peroxide), zero synthetic emulsifiers, and zero godown stale aging.</li>
+                                    <li><span class="bullet">✔</span> <strong>Digital Freshness Passport:</strong> Verifiable batch QR code on each pack displaying exact grain origin, moisture, and milling timestamp.</li>
+                                </ul>
+                            </div>
+
+                            <div class="sqa-card">
+                                <div class="sqa-card-header">
+                                    <div class="sqa-card-icon icon-red">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                                    </div>
+                                    <h4>Who Are Its Customers?</h4>
+                                </div>
+                                <p>Targeted at <strong>health-conscious urban households (SEC A/B)</strong> in Tier-1 and Tier-2 North Indian cities seeking authentic nutrition without modern industrial processing shortcuts.</p>
+                                <ul class="sqa-card-list">
+                                    <li><span class="bullet">✔</span> <strong>Urban Quality-Conscious Families:</strong> Dual-income working households in Delhi-NCR, Chandigarh, Jaipur, and Lucknow prioritizing nutrition and digestive well-being.</li>
+                                    <li><span class="bullet">✔</span> <strong>Diabetic &amp; Chronic Care Patients:</strong> 77M+ Indian diabetics requiring clinically low-glycemic, high-soluble-fibre staple flours that prevent post-prandial blood sugar spikes.</li>
+                                    <li><span class="bullet">✔</span> <strong>Discerning Homemakers:</strong> Cooking enthusiasts seeking 74%+ water absorption capacity for rotis that stay exceptionally soft for 8+ hours in school and office lunchboxes.</li>
+                                </ul>
+                            </div>
+
+                            <div class="sqa-card">
+                                <div class="sqa-card-header">
+                                    <div class="sqa-card-icon icon-green">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                                    </div>
+                                    <h4>How Does It Generate Revenue?</h4>
+                                </div>
+                                <p>Monetizes freshness via a <strong>Direct-to-Consumer (D2C) subscription-first platform</strong> that eliminates traditional 3-tier distributor wholesale margins (28–32%).</p>
+                                <ul class="sqa-card-list">
+                                    <li><span class="bullet">✔</span> <strong>Household Subscriptions (78% Rev):</strong> Recurring weekly/bi-weekly deliveries (5kg / 10kg packs). Generates predictable MRR, ₹4,800 annual LTV, and low monthly churn (&lt;3.2%).</li>
+                                    <li><span class="bullet">✔</span> <strong>Society Batch Drops / RWA (16% Rev):</strong> Consolidated multi-household orders in high-rise gated societies, lowering last-mile delivery cost to ₹4.20/kg.</li>
+                                    <li><span class="bullet">✔</span> <strong>On-Demand Specialty Orders (6% Rev):</strong> Festive gifting hampers, artisanal specialty grains, and trial packs converting into recurring subscribers.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="sqa-framework-box">
+                            <div class="sqa-fw-badge">ACADEMIC FRAMEWORK SYNTHESIS</div>
+                            <div class="sqa-fw-content">
+                                <h4>Business Model Innovation: Disintermediating FMCG Distribution for Freshness</h4>
+                                <p>Conventional staple FMCG brands (Aashirvaad, Fortune) spend 28–32% of retail price on C&amp;F agents, stockists, and retailers, forcing a 60–90 day shelf-life buffer that requires stale preservatives or nutrient-depleting high-heat roller milling. Annapoorna redirects these distributor margins into <strong>rapid refrigerated/express logistics and cold-stone milling</strong>, delivering 42.5% gross margin while offering superior product value to the end consumer.</p>
+                            </div>
+                        </div>
+
+                        <div class="sqa-table-wrap">
+                            <table class="sqa-table">
+                                <thead>
+                                    <tr>
+                                        <th>Revenue Channel</th>
+                                        <th>Revenue Share (%)</th>
+                                        <th>Unit Price (Avg)</th>
+                                        <th>Target Persona</th>
+                                        <th>SCM Demand Pull Characteristic</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>D2C Household Subscriptions</strong></td>
+                                        <td><strong>78%</strong> (Primary Engine)</td>
+                                        <td>₹68 / kg (AOV ₹420)</td>
+                                        <td>Urban nuclear &amp; joint families</td>
+                                        <td>100% Deterministic pull; locked 18 hrs before night milling</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Society Batch Drops (RWA)</strong></td>
+                                        <td><strong>16%</strong> (High-Margin)</td>
+                                        <td>₹62 / kg (AOV ₹1,850)</td>
+                                        <td>Gated high-rise complexes</td>
+                                        <td>Cluster scheduled drops; -38% last-mile fulfillment route cost</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Artisanal Trial &amp; Gifting</strong></td>
+                                        <td><strong>6%</strong> (Acquisition)</td>
+                                        <td>₹85 / kg (AOV ₹290)</td>
+                                        <td>Health seekers, festival buyers</td>
+                                        <td>On-demand pull; buffered by 2% contingency batch sizing</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- TAB 2: Competitive Strategy -->
+                    <div class="sqa-tab-pane" id="sqa-tab-2" role="tabpanel">
+                        <div class="sqa-question-banner">
+                            <div class="sqa-q-label">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px;"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                                <span>Academic Rubric Component 2 · Competitive Strategy</span>
+                            </div>
+                            <h3 class="sqa-q-text">Does it compete on cost, differentiation, speed, quality or customer experience?</h3>
+                        </div>
+
+                        <div class="sqa-content-grid">
+                            <div class="sqa-card">
+                                <div class="sqa-card-header">
+                                    <div class="sqa-card-icon icon-red">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    </div>
+                                    <h4>Core Strategy: Differentiation &amp; Speed</h4>
+                                </div>
+                                <p>Annapoorna competes strictly on <strong>Focused Differentiation and Speed (Freshness Velocity)</strong>, deliberately rejecting commodity Cost Leadership.</p>
+                                <ul class="sqa-card-list">
+                                    <li><span class="bullet">✘</span> <strong>Why Not Cost Leadership?</strong> Commodity giants process millions of tonnes using high-speed industrial roller mills (&gt;60°C friction heat), which strips living germ oils to maximize shelf life. Price-warring against subsidized giants is value-destructive.</li>
+                                    <li><span class="bullet">✔</span> <strong>Freshness Velocity Moat:</strong> By delivering within 48–72 hours of grinding, Annapoorna captures volatile aromatic fatty acids and active lipase enzymes that vanish in 30-day supermarket flours.</li>
+                                </ul>
+                            </div>
+
+                            <div class="sqa-card">
+                                <div class="sqa-card-header">
+                                    <div class="sqa-card-icon icon-gold">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                                    </div>
+                                    <h4>Quality &amp; Culinary Performance</h4>
+                                </div>
+                                <p>Product superiority is engineered into every stage of milling, delivering tangible culinary and clinical benefits.</p>
+                                <ul class="sqa-card-list">
+                                    <li><span class="bullet">✔</span> <strong>Intact Starch Granules:</strong> Low-temperature emery stone grinding limits starch damage to &lt;5.5% (vs. &gt;11% in roller mills), enabling 74%+ water absorption capacity.</li>
+                                    <li><span class="bullet">✔</span> <strong>8-Hour Soft Roti Guarantee:</strong> Dough absorbs 35% more water, ensuring rotis retain softness and moisture for 8+ hours without needing oil or shortening.</li>
+                                    <li><span class="bullet">✔</span> <strong>Clinical Glycemic Control:</strong> Low-GI blend clinically proven to slow carbohydrate breakdown, supporting blood glucose management.</li>
+                                </ul>
+                            </div>
+
+                            <div class="sqa-card">
+                                <div class="sqa-card-header">
+                                    <div class="sqa-card-icon icon-green">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                                    </div>
+                                    <h4>Customer Experience &amp; Trust</h4>
+                                </div>
+                                <p>Building brand loyalty through radical operational transparency and modern digital convenience.</p>
+                                <ul class="sqa-card-list">
+                                    <li><span class="bullet">✔</span> <strong>Farm-to-Fork Traceability:</strong> GS1 QR code on every pouch connects consumers to the exact farm mandi, lab test report, and cold-milling timestamp.</li>
+                                    <li><span class="bullet">✔</span> <strong>Frictionless Subscription UX:</strong> 1-click pause, reschedule, blend swap, or vacation hold via WhatsApp or mobile app.</li>
+                                    <li><span class="bullet">✔</span> <strong>Zero-Questions-Asked Freshness Pledge:</strong> 100% refund or free replacement if delivery exceeds 72 hours from grinding or if quality is compromised.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="sqa-framework-box">
+                            <div class="sqa-fw-badge">MICHAEL PORTER &amp; TREACY-WIERSEMA SYNTHESIS</div>
+                            <div class="sqa-fw-content">
+                                <h4>Strategic Positioning: Product Leadership &amp; Focused Differentiation</h4>
+                                <p>In Michael Porter's Generic Strategy framework, Annapoorna occupies <strong>Focused Differentiation</strong> targeting affluent health-conscious consumers willing to pay a 15–22% premium for uncompromised nutrition. Under Treacy &amp; Wiersema's Value Disciplines, it leads on <strong>Product Leadership (Living Cold-Ground Flour)</strong> and <strong>Customer Intimacy (Subscription Convenience)</strong>, explicitly steering clear of the low-cost commodity trap.</p>
+                            </div>
+                        </div>
+
+                        <div class="sqa-table-wrap">
+                            <table class="sqa-table">
+                                <thead>
+                                    <tr>
+                                        <th>Strategic Dimension</th>
+                                        <th>Industrial Commodity Atta (Aashirvaad / Fortune)</th>
+                                        <th>Annapoorna Fresh Chakki Atta</th>
+                                        <th>Competitive Advantage</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Competitive Basis</strong></td>
+                                        <td>Cost Leadership &amp; National Distribution Volume</td>
+                                        <td><strong>Focused Differentiation &amp; Freshness Velocity</strong></td>
+                                        <td>Inelastic demand; +20% price premium tolerance</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Milling Technology</strong></td>
+                                        <td>Steel Roller Mills (&gt;60°C; heat denatures germ)</td>
+                                        <td><strong>Traditional Emery Stone Chakki (&lt;38°C cold grind)</strong></td>
+                                        <td>Full natural vitamin E, live enzymes, zero burnt bran</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Supply Chain Age</strong></td>
+                                        <td>30 to 90 Days (Multi-tier C&amp;F godown buffer)</td>
+                                        <td><strong>&lt; 72 Hours (Milled-to-Order D2C Delivery)</strong></td>
+                                        <td>Zero rancidity, peak nutty aroma, zero preservatives</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Water Absorption</strong></td>
+                                        <td>58% – 62% (High starch damage)</td>
+                                        <td><strong>72% – 76% (Intact starch granules)</strong></td>
+                                        <td>Rotis remain soft &amp; pliable for 8+ hours</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Supply Chain Traceability</strong></td>
+                                        <td>Aggregate batch code; no farm visibility</td>
+                                        <td><strong>GS1-128 Dynamic QR Code Digital Passport</strong></td>
+                                        <td>Radical trust; farm gate to kitchen audit trail</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- TAB 3: Supply Chain Strategy -->
+                    <div class="sqa-tab-pane" id="sqa-tab-3" role="tabpanel">
+                        <div class="sqa-question-banner">
+                            <div class="sqa-q-label">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px;"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                                <span>Academic Rubric Component 3 · Supply Chain Strategy</span>
+                            </div>
+                            <h3 class="sqa-q-text">How should procurement, production, inventory and delivery support its competitive strategy?</h3>
+                        </div>
+
+                        <div class="sqa-content-grid">
+                            <div class="sqa-card">
+                                <div class="sqa-card-header">
+                                    <div class="sqa-card-icon icon-gold">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+                                    </div>
+                                    <h4>Procurement: Direct FPO Contracts</h4>
+                                </div>
+                                <p>Sourcing directly from <strong>Farmer Producer Organizations (FPOs)</strong> across Punjab and Haryana, bypassing APMC middleman commissions.</p>
+                                <ul class="sqa-card-list">
+                                    <li><span class="bullet">✔</span> <strong>Direct Sourcing Hubs:</strong> Khanna Mandi (Punjab) and Karnal Mandi (Haryana) eliminate 8–11% in arhatiya broker cuts.</li>
+                                    <li><span class="bullet">✔</span> <strong>Strict Intake Thresholds:</strong> Minimum 28% wet gluten, hectolitre weight &gt;78 kg/hL, moisture &lt;10.5%, and zero chemical pesticide residues.</li>
+                                    <li><span class="bullet">✔</span> <strong>Harvest Seasonal Hedging:</strong> Silo stocking during peak Rabi harvest (April–June) locks in low raw grain commodity prices for 12 months.</li>
+                                </ul>
+                            </div>
+
+                            <div class="sqa-card">
+                                <div class="sqa-card-header">
+                                    <div class="sqa-card-icon icon-red">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                                    </div>
+                                    <h4>Production: Make-To-Order (MTO)</h4>
+                                </div>
+                                <p>Zero speculative milling. Grinding is triggered strictly by <strong>confirmed consumer subscription pull</strong> locked at 18:00 daily.</p>
+                                <ul class="sqa-card-list">
+                                    <li><span class="bullet">✔</span> <strong>Night Milling Shift (20:00–02:00):</strong> Chakkis grind only the exact batch tonnage ordered for next-day dispatch.</li>
+                                    <li><span class="bullet">✔</span> <strong>Cold-Chakki Engineering:</strong> Variable Frequency Drives (VFD) keep stone rotation slow and infrared pyrometers maintain flour temperature strictly &lt;38°C.</li>
+                                    <li><span class="bullet">✔</span> <strong>Hermetic Nitrogen Flush:</strong> Milled flour is packed immediately into EVOH barrier pouches with nitrogen purge (&lt;1.5% residual oxygen).</li>
+                                </ul>
+                            </div>
+
+                            <div class="sqa-card">
+                                <div class="sqa-card-header">
+                                    <div class="sqa-card-icon icon-green">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                                    </div>
+                                    <h4>Inventory &amp; Delivery: Zero Godowns</h4>
+                                </div>
+                                <p>Decoupling inventory at the raw grain silo while maintaining a <strong>zero-inventory pull pipeline</strong> downstream for finished flour.</p>
+                                <ul class="sqa-card-list">
+                                    <li><span class="bullet">✔</span> <strong>Strategic Decoupling Point:</strong> Store 60–90 days of safety stock as whole grain in Baddi silos (grain stores 12+ months safely), but maintain ZERO finished flour stock.</li>
+                                    <li><span class="bullet">✔</span> <strong>Overnight Line-Haul:</strong> 250 km transit from Baddi Mill to Narela Cross-Dock in 5.5 hours during off-peak night traffic.</li>
+                                    <li><span class="bullet">✔</span> <strong>Electric Last-Mile Fleet:</strong> Micro-hubs in Gurugram, Noida, and Tri-City deploy route-optimized EVs for doorstep delivery before 11:00 AM.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="sqa-framework-box">
+                            <div class="sqa-fw-badge">MARSHALL FISHER &amp; CHOPRA-MEINDL PARADIGM</div>
+                            <div class="sqa-fw-content">
+                                <h4>Hybrid Decoupling: Efficient Push Upstream + Responsive Pull Downstream</h4>
+                                <p>Following Marshall Fisher's (1997) classic SCM framework, raw wheat is a <em>functional commodity</em> requiring an <strong>Efficient Push Supply Chain</strong> (economies of scale in procurement, bulk silo storage). However, once milled, fresh chakki atta becomes an <em>innovative, perishable product</em> requiring a <strong>Responsive Pull Supply Chain</strong>. Placing the Order Penetration Point (OPP) at the grain silo resolves the trade-off, enabling both cost efficiency and uncompromised freshness.</p>
+                            </div>
+                        </div>
+
+                        <div class="sqa-table-wrap">
+                            <table class="sqa-table">
+                                <thead>
+                                    <tr>
+                                        <th>SC Functional Pillar</th>
+                                        <th>Operational Strategy</th>
+                                        <th>Key Performance Metric</th>
+                                        <th>Direct Alignment to Competitive Strategy</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Procurement</strong></td>
+                                        <td>Direct FPO contracts; Rabi harvest season hedging</td>
+                                        <td>Raw grain cost -9.5%; Gluten &gt;28%</td>
+                                        <td>Locks in premium wheat quality at competitive base costs</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Production</strong></td>
+                                        <td>Make-To-Order (MTO) cold stone milling (&lt;38°C)</td>
+                                        <td>Batch lead time &lt;4h; Temp &lt;38°C</td>
+                                        <td>Preserves live wheat germ, enzymes, and high water absorption</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Inventory</strong></td>
+                                        <td>Strategic decoupling at grain silo; 0 finished stock</td>
+                                        <td>Grain cover: 75 days; Flour cover: 0 days</td>
+                                        <td>Eliminates flour rancidity and godown obsolescence risk</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Distribution</strong></td>
+                                        <td>Overnight line-haul + morning EV cluster delivery</td>
+                                        <td>Order-to-door &lt;72h; OTIF &gt;98.6%</td>
+                                        <td>Fulfills the core brand promise: "Milled Today, On Table Tomorrow"</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- TAB 4: Supply Chain Capabilities -->
+                    <div class="sqa-tab-pane" id="sqa-tab-4" role="tabpanel">
+                        <div class="sqa-question-banner">
+                            <div class="sqa-q-label">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px;"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                                <span>Academic Rubric Component 4 · Supply Chain Capabilities</span>
+                            </div>
+                            <h3 class="sqa-q-text">What capabilities are required in forecasting, sourcing, production, inventory management, technology and logistics?</h3>
+                        </div>
+
+                        <div class="sqa-content-grid">
+                            <div class="sqa-card">
+                                <div class="sqa-card-header">
+                                    <div class="sqa-card-icon icon-gold">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                                    </div>
+                                    <h4>Forecasting &amp; Sourcing Capabilities</h4>
+                                </div>
+                                <p>Transforming agricultural volatility into high-precision operational inputs.</p>
+                                <ul class="sqa-card-list">
+                                    <li><span class="bullet">✔</span> <strong>ML Demand Sensing:</strong> Time-series algorithms integrating subscription schedules, seasonal festivals (Navratri, Diwali surges), weather, and churn rate, achieving &lt;4.5% MAPE.</li>
+                                    <li><span class="bullet">✔</span> <strong>Mobile Agronomic Quality Testing:</strong> Field-deployable Near-Infrared (NIR) analyzers testing gluten, protein, and moisture at farm collection points in &lt;60 seconds.</li>
+                                    <li><span class="bullet">✔</span> <strong>Dual-Source Agility:</strong> 70% contracted FPO volume + 30% spot mandi buffering to absorb regional harvest anomalies or rain damage.</li>
+                                </ul>
+                            </div>
+
+                            <div class="sqa-card">
+                                <div class="sqa-card-header">
+                                    <div class="sqa-card-icon icon-red">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                                    </div>
+                                    <h4>Production &amp; Inventory Capabilities</h4>
+                                </div>
+                                <p>Automated, flexible batch manufacturing and hermetic storage.</p>
+                                <ul class="sqa-card-list">
+                                    <li><span class="bullet">✔</span> <strong>Closed-Loop Thermal Feedback:</strong> Automated infrared pyrometers monitoring stone faces; throttles grain feed if temperature nears 38°C.</li>
+                                    <li><span class="bullet">✔</span> <strong>Modular Chakki Bank Scalability:</strong> 12 independent 150 kg/hr stone chakkis can be engaged or paused individually within 5 minutes to track daily volume.</li>
+                                    <li><span class="bullet">✔</span> <strong>IoT Hermetic Silo Telemetry:</strong> Ultrasonic level gauges, nitrogen blanket purges, and automated FEFO rotation preventing pest infestation and moisture ingress.</li>
+                                </ul>
+                            </div>
+
+                            <div class="sqa-card">
+                                <div class="sqa-card-header">
+                                    <div class="sqa-card-icon icon-blue">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                    </div>
+                                    <h4>Technology &amp; Logistics Capabilities</h4>
+                                </div>
+                                <p>End-to-end digital orchestration across fleet telematics and consumer touchpoints.</p>
+                                <ul class="sqa-card-list">
+                                    <li><span class="bullet">✔</span> <strong>GS1-128 Dynamic Digital Passports:</strong> Inline thermal ink-jet printing encodes lot ID, farm mandi, milling time, and courier ID into scannable QR codes.</li>
+                                    <li><span class="bullet">✔</span> <strong>Dynamic Vehicle Routing (VRP):</strong> AI route clustering groups residential delivery drops within 500m radius into consolidated morning EV runs.</li>
+                                    <li><span class="bullet">✔</span> <strong>Dedicated EV Fleet:</strong> Electric vans (Euler HiLoad / Tata Ace EV) cut last-mile delivery costs by 52% and urban carbon emissions by 64%.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="sqa-framework-box">
+                            <div class="sqa-fw-badge">HAU LEE'S TRIPLE-A SUPPLY CHAIN MATRIX</div>
+                            <div class="sqa-fw-content">
+                                <h4>Capabilities Architecture: Agility, Adaptability &amp; Alignment</h4>
+                                <p>Annapoorna operationalizes Hau Lee's (2004) Triple-A paradigm: <strong>Agile</strong> in responding to daily demand spikes via 18:00 MTO batching; <strong>Adaptable</strong> through modular chakki banks and dual-origin grain sourcing (Punjab + MP); and <strong>Aligned</strong> through FPO quality-premium incentives that reward farmers for grain protein content exceeding 12.5%.</p>
+                            </div>
+                        </div>
+
+                        <div class="sqa-table-wrap">
+                            <table class="sqa-table">
+                                <thead>
+                                    <tr>
+                                        <th>Capability Domain</th>
+                                        <th>Core Technology / Tool</th>
+                                        <th>Benchmark Standard</th>
+                                        <th>Critical Operational Risk Mitigated</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Demand Forecasting</strong></td>
+                                        <td>ML Gradient Boosting + Calendar Sensing</td>
+                                        <td>MAPE &lt; 4.5%; Daily 18h lock</td>
+                                        <td>Over-milling spoilage or morning stock-outs</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Grain Sourcing</strong></td>
+                                        <td>Mobile NIR Analyzers &amp; FPO Quality Portals</td>
+                                        <td>Gluten &gt;28%, Moisture &lt;10.5%</td>
+                                        <td>Pest-damaged, low-protein, or adulterated wheat</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Clean Production</strong></td>
+                                        <td>12x VFD Emery Stones + IR Pyrometers</td>
+                                        <td>Discharge Temp &lt;38°C</td>
+                                        <td>Thermal starch damage &amp; nutrient destruction</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Packaging &amp; Traceability</strong></td>
+                                        <td>VFFS N2 Purge + GS1 QR Serialization</td>
+                                        <td>Residual O2 &lt;1.5%; 100% QR trace</td>
+                                        <td>Flour lipid oxidation and consumer distrust</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Last-Mile Logistics</strong></td>
+                                        <td>VRP Cluster Algorithms + Electric Fleet</td>
+                                        <td>Delivery Cost ₹4.20/kg; OTIF &gt;98%</td>
+                                        <td>Traffic delays, urban congestion, and high fuel costs</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- TAB 5: Network Structure -->
+                    <div class="sqa-tab-pane" id="sqa-tab-5" role="tabpanel">
+                        <div class="sqa-question-banner">
+                            <div class="sqa-q-label">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px;"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                                <span>Academic Rubric Component 5 · Network Structure</span>
+                            </div>
+                            <h3 class="sqa-q-text">Where should manufacturing facilities, warehouses, distribution centres and fulfilment centres be located?</h3>
+                        </div>
+
+                        <div class="sqa-content-grid">
+                            <div class="sqa-card">
+                                <div class="sqa-card-header">
+                                    <div class="sqa-card-icon icon-red">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                                    </div>
+                                    <h4>Central Mill: Baddi, Himachal Pradesh</h4>
+                                </div>
+                                <p>Single centralized stone-milling processing facility located in the <strong>Baddi Industrial Corridor (Solan District, HP)</strong>.</p>
+                                <ul class="sqa-card-list">
+                                    <li><span class="bullet">✔</span> <strong>Geographic Sweet Spot:</strong> Positioned 120–160 km from Punjab/Haryana wheat mandis and 250 km from Delhi-NCR consumption center.</li>
+                                    <li><span class="bullet">✔</span> <strong>Microclimate Advantage:</strong> Sub-Himalayan ambient temperatures (4–6°C cooler than plains) reduce artificial chilling energy consumption by 28%.</li>
+                                    <li><span class="bullet">✔</span> <strong>Infrastructure Synergies:</strong> High-reliability 24/7 industrial electric power and clean mountain air free from urban vehicular particulate smog.</li>
+                                </ul>
+                            </div>
+
+                            <div class="sqa-card">
+                                <div class="sqa-card-header">
+                                    <div class="sqa-card-icon icon-gold">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                                    </div>
+                                    <h4>Sourcing Mandi Aggregation Nodes</h4>
+                                </div>
+                                <p>Dual upstream procurement hubs with pre-cleaning and primary storage capacity.</p>
+                                <ul class="sqa-card-list">
+                                    <li><span class="bullet">✔</span> <strong>Khanna Mandi Hub (Punjab):</strong> Asia's largest grain market (120 km from Baddi); primary procurement node for high-gluten PBW-550 and HD-2967 wheat.</li>
+                                    <li><span class="bullet">✔</span> <strong>Karnal Mandi Hub (Haryana):</strong> Premier grain hub (160 km from Baddi); specialized in high-protein traditional cultivars and C-306 grain.</li>
+                                    <li><span class="bullet">✔</span> <strong>Aggregation Silos:</strong> 1,500 MT airtight metal silos at each mandi for intake moisture equalization before transfer to Baddi.</li>
+                                </ul>
+                            </div>
+
+                            <div class="sqa-card">
+                                <div class="sqa-card-header">
+                                    <div class="sqa-card-icon icon-green">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                                    </div>
+                                    <h4>Cross-Dock DC &amp; Urban Micro-Spokes</h4>
+                                </div>
+                                <p>Non-storage cross-docking network minimizing dwell times.</p>
+                                <ul class="sqa-card-list">
+                                    <li><span class="bullet">✔</span> <strong>Central Cross-Dock DC (Narela, North Delhi):</strong> Zero-storage cross-dock facility. Line-haul trucks dock at 04:00 AM; automated sorting stages parcels into regional delivery vans within 120 minutes (&lt;4h dwell time).</li>
+                                    <li><span class="bullet">✔</span> <strong>Tri-City Direct Spoke:</strong> Direct delivery from Baddi Mill to Chandigarh, Mohali, and Panchkula (&lt;45 km, &lt;2 hours transit).</li>
+                                    <li><span class="bullet">✔</span> <strong>NCR Micro-Hubs:</strong> Gurugram Sector 18 (covering South Delhi &amp; Cyber City) and Noida Sector 63 (covering East Delhi &amp; Noida Expressway).</li>
+                                    <li><span class="bullet">✔</span> <strong>Phase 2 Expansion Spokes:</strong> Jaipur (Ajmer Road) and Lucknow (Shaheed Path) via 6-hour overnight express corridors.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="sqa-framework-box">
+                            <div class="sqa-fw-badge">CHOPRA &amp; MEINDL NETWORK DESIGN MODEL</div>
+                            <div class="sqa-fw-content">
+                                <h4>Two-Tier Hub-and-Spoke Topology with Zero Downstream Warehousing</h4>
+                                <p>Applying Sunil Chopra's Network Design principles, Annapoorna <strong>centralizes high-CAPEX capital equipment</strong> (grain silos, Sortex optical cleaners, cold emery stone chakkis) at a single optimal production node (Baddi) to maximize economies of scale and capacity utilization. Conversely, it <strong>decentralizes fulfillment</strong> across low-CAPEX cross-docking micro-hubs in urban consumption nodes, cutting last-mile delivery costs while keeping finished inventory buffer at absolute zero.</p>
+                            </div>
+                        </div>
+
+                        <div class="sqa-table-wrap">
+                            <table class="sqa-table">
+                                <thead>
+                                    <tr>
+                                        <th>Facility Node</th>
+                                        <th>Location</th>
+                                        <th>Core Operational Function</th>
+                                        <th>Inbound / Outbound Lead Time</th>
+                                        <th>Inventory Policy</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Central Processing Mill</strong></td>
+                                        <td>Baddi Industrial Zone, Solan (HP)</td>
+                                        <td>Raw grain storage, Sortex cleaning, Cold chakki milling, VFFS N2 packaging</td>
+                                        <td>Inbound: 3h from Mandi / Outbound: 0h (MTO)</td>
+                                        <td>75 Days Grain Silo / 0 Days Flour</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Sourcing Mandi Hub 1</strong></td>
+                                        <td>Khanna Mandi, Punjab</td>
+                                        <td>Direct FPO procurement, NIR gluten testing, bulk pre-cleaning</td>
+                                        <td>Inbound: Farm Gate / Outbound: 2.5h to Baddi</td>
+                                        <td>Transient buffer (max 48h)</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Sourcing Mandi Hub 2</strong></td>
+                                        <td>Karnal Mandi, Haryana</td>
+                                        <td>Traditional Sharbati wheat procurement, moisture drying</td>
+                                        <td>Inbound: Farm Gate / Outbound: 3.5h to Baddi</td>
+                                        <td>Transient buffer (max 48h)</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Central Cross-Dock DC</strong></td>
+                                        <td>Narela / Bawana Industrial Area, North Delhi</td>
+                                        <td>Deconsolidation of line-haul trucks, conveyor sorting into route delivery cages</td>
+                                        <td>Inbound: 5.5h (Overnight) / Outbound: 45m</td>
+                                        <td>Zero Warehousing (Dwell &lt;4h)</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Micro-Fulfilment Spoke 1</strong></td>
+                                        <td>Sector 18, Gurugram</td>
+                                        <td>EV fleet charging, RWA society consolidated drop staging</td>
+                                        <td>Inbound: 45m from Narela / Doorstep: &lt;60m</td>
+                                        <td>Zero Stock (Transit staging only)</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Micro-Fulfilment Spoke 2</strong></td>
+                                        <td>Sector 63, Noida</td>
+                                        <td>EV fleet staging, East Delhi &amp; Noida Expressway last-mile delivery</td>
+                                        <td>Inbound: 50m from Narela / Doorstep: &lt;60m</td>
+                                        <td>Zero Stock (Transit staging only)</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- TAB 6: Planning Horizon -->
+                    <div class="sqa-tab-pane" id="sqa-tab-6" role="tabpanel">
+                        <div class="sqa-question-banner">
+                            <div class="sqa-q-label">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px;"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                                <span>Academic Rubric Component 6 · Planning Horizon</span>
+                            </div>
+                            <h3 class="sqa-q-text">How should the brand plan short-term operations, medium-term capacity and long-term expansion?</h3>
+                        </div>
+
+                        <div class="sqa-content-grid">
+                            <div class="sqa-card">
+                                <div class="sqa-card-header">
+                                    <div class="sqa-card-icon icon-red">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                                    </div>
+                                    <h4>Short-Term: Daily to 3 Months</h4>
+                                </div>
+                                <p>Flawless execution of daily S&amp;OP cycles, batch quality control, and route optimization.</p>
+                                <ul class="sqa-card-list">
+                                    <li><span class="bullet">✔</span> <strong>Daily 18:00 S&amp;OP Lock:</strong> Daily order cutoff aggregates subscription orders; generates automated night milling schedule (20:00–02:00) and line-haul manifest.</li>
+                                    <li><span class="bullet">✔</span> <strong>Dynamic EV Route Dispatch:</strong> Automated route generation clusters morning deliveries by residential society pin codes, targeting 100% completion before 11:00 AM.</li>
+                                    <li><span class="bullet">✔</span> <strong>Bi-Weekly Stone Dressing:</strong> Emery stones undergo laser alignment and traditional re-grooving every 14 days to preserve shearing edges and maintain low friction.</li>
+                                    <li><span class="bullet">✔</span> <strong>Continuous Shift QA:</strong> Hourly lab tests for wet gluten (&gt;28%), falling number, moisture (&lt;10.5%), and microbiological cleanliness.</li>
+                                </ul>
+                            </div>
+
+                            <div class="sqa-card">
+                                <div class="sqa-card-header">
+                                    <div class="sqa-card-icon icon-gold">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                                    </div>
+                                    <h4>Medium-Term: 3 to 12 Months</h4>
+                                </div>
+                                <p>Seasonal procurement campaigns, modular equipment additions, and blend portfolio tuning.</p>
+                                <ul class="sqa-card-list">
+                                    <li><span class="bullet">✔</span> <strong>Rabi Harvest Campaign (April–June):</strong> Hedging and procuring 60–90 days of annual wheat requirements at mandi harvest lows; managing silo capacity and cash flow working capital.</li>
+                                    <li><span class="bullet">✔</span> <strong>Modular Chakki Scaling:</strong> Adding modular 150 kg/hr stone chakkis in pairs as subscriber density increases (+1,500 subscribers per module).</li>
+                                    <li><span class="bullet">✔</span> <strong>Festive &amp; Seasonal Surges:</strong> Pre-booking packaging materials and seasonal delivery staff for festival peaks; introducing seasonal Bajra/Jowar/Makka winter blends.</li>
+                                </ul>
+                            </div>
+
+                            <div class="sqa-card">
+                                <div class="sqa-card-header">
+                                    <div class="sqa-card-icon icon-green">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+                                    </div>
+                                    <h4>Long-Term: 1 to 5 Years</h4>
+                                </div>
+                                <p>Multi-regional network replication, 100% decarbonization, and upstream regenerative farming.</p>
+                                <ul class="sqa-card-list">
+                                    <li><span class="bullet">✔</span> <strong>Geographic Expansion (Central India Mill):</strong> Establishing Greenfield Chakki Mill 2 in Indore (Madhya Pradesh) by Year 3 to tap MP Sharbati wheat belt and service Mumbai, Pune, and Ahmedabad.</li>
+                                    <li><span class="bullet">✔</span> <strong>100% Fleet Decarbonization:</strong> Transitioning entire line-haul transport to LNG/electric heavy vehicles and 100% last-mile deliveries to solar-charged EV fleets by Year 4.</li>
+                                    <li><span class="bullet">✔</span> <strong>Regenerative Agriculture Buyback:</strong> Transitioning 2,500+ acres of Punjab/Haryana farmland to zero-chemical farming via multi-year farmer contracts.</li>
+                                    <li><span class="bullet">✔</span> <strong>Fully Biodegradable Packaging:</strong> Phasing out multi-layer plastics in favor of 100% home-compostable barrier pouches derived from cornstarch and seaweed.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="sqa-framework-box">
+                            <div class="sqa-fw-badge">ROBERT ANTHONY'S PLANNING HIERARCHY &amp; S&amp;OP</div>
+                            <div class="sqa-fw-content">
+                                <h4>Hierarchical Integration: Operational Control to Strategic Transformation</h4>
+                                <p>Annapoorna synchronizes all three tiers of Anthony's planning triangle: <strong>Operational Control</strong> (daily 18h MTO locks, night grinding, morning EV routing); <strong>Management Control</strong> (quarterly harvest grain price hedging, modular mill scaling, seasonal product introductions); and <strong>Strategic Planning</strong> (multi-region geographic expansion to Western India, complete fleet electrification, and regenerative farm backward integration).</p>
+                            </div>
+                        </div>
+
+                        <div class="sqa-table-wrap">
+                            <table class="sqa-table">
+                                <thead>
+                                    <tr>
+                                        <th>Planning Horizon</th>
+                                        <th>Time Horizon</th>
+                                        <th>Core Operational Mandates</th>
+                                        <th>Target Milestone / KPI Deliverable</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Short-Term (Operational)</strong></td>
+                                        <td>Daily to 3 Months</td>
+                                        <td>18:00 MTO lock; night stone milling; morning EV dispatch; bi-weekly stone dressing; daily gluten/moisture QA</td>
+                                        <td>Flour Age &lt;72h; OTIF &gt;98.6%; Zero finished goods waste</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Medium-Term (Tactical)</strong></td>
+                                        <td>3 to 12 Months</td>
+                                        <td>Rabi harvest grain procurement (60-90d cover); modular chakki bank additions; seasonal winter multigrain blends</td>
+                                        <td>Raw grain savings 11%; Silo utilization &gt;92%; +6,000 subscribers</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Long-Term (Strategic)</strong></td>
+                                        <td>1 to 5 Years</td>
+                                        <td>Greenfield Central India Mill (Indore); 100% fleet electrification; 2,500-acre regenerative contract farming; compostable bags</td>
+                                        <td>100,000+ Active Subscribers; LTV:CAC &gt;5.2; 100% plastic-free packaging</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== ANIMATED TWO-TIER HYBRID NETWORK MAP ==================== -->
+        <section id="network" class="section">
+            <div class="container">
+                <div class="section-meta reveal-on-scroll">
+                    <span class="eyebrow-pill pill-gold">Network Topology & Live Telematics</span>
+                    <h2 class="section-title">Animated Two-Tier Hybrid Network Map</h2>
+                    <p class="section-subtitle">Real-time simulation of the North India supply corridor. Watch moving transport fleets along highway lanes, pulsating radar hubs, and click any node or corridor to inspect live telematics.</p>
+                </div>
+
+                <div class="map-command-center reveal-on-scroll">
+                    <div class="map-telemetry-header">
+                        <div class="map-filter-pills">
+                            <button class="mf-pill active" data-map-filter="all">All Corridors & Hubs</button>
+                            <button class="mf-pill" data-map-filter="verified">Phase 1 Operational</button>
+                            <button class="mf-pill" data-map-filter="proposed">Phase 2/3 Expansion</button>
+                            <button class="mf-pill" data-map-filter="sourcing">Grain Mandis</button>
+                        </div>
+                        <div style="font-size:0.8rem;color:rgba(255,255,255,0.7);display:flex;align-items:center;gap:12px;">
+                            <span style="display:inline-flex;align-items:center;gap:6px;"><span class="pill-dot-live"></span> Live GPS Fleet Telematics Active</span>
+                        </div>
+                    </div>
+
+                    <div class="map-canvas-container">
+                        <svg viewBox="0 0 1000 580" class="map-svg-modern" id="mainNetworkMapSvg">
+                            <defs>
+                                <radialGradient id="hubGlowRed" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="#C8102E" stop-opacity="0.85"/>
+                                    <stop offset="100%" stop-color="#C8102E" stop-opacity="0"/>
+                                </radialGradient>
+                                <path id="pathKhannaBaddi" d="M 130 120 Q 300 75, 500 95"/>
+                                <path id="pathTriCity" d="M 500 95 L 270 210"/>
+                                <path id="pathKarnalBaddi" d="M 160 320 Q 350 200, 500 95"/>
+                                <path id="pathLineHaul" d="M 500 95 L 500 390"/>
+                                <path id="pathNcrGgn" d="M 500 390 Q 400 450, 320 500"/>
+                                <path id="pathNcrNoida" d="M 500 390 Q 600 450, 680 500"/>
+                            </defs>
+
+                            <rect width="1000" height="580" fill="#0B0E14" rx="16"/>
+                            <path d="M 0 100 L 1000 100 M 0 200 L 1000 200 M 0 300 L 1000 300 M 0 400 L 1000 400 M 0 500 L 1000 500" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+                            <path d="M 150 0 L 150 580 M 300 0 L 300 580 M 500 0 L 500 580 M 700 0 L 700 580 M 850 0 L 850 580" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+
+                            <!-- Highway corridors -->
+                            <path d="M 130 120 Q 300 75, 500 95" stroke="#D4A843" stroke-width="2.5" stroke-dasharray="6,4" class="map-line line-sourcing"/>
+                            <path d="M 160 320 Q 350 200, 500 95" stroke="#D4A843" stroke-width="2.5" stroke-dasharray="6,4" class="map-line line-sourcing"/>
+                            <path d="M 500 95 L 270 210" stroke="#10B981" stroke-width="3.5" class="map-line line-verified"/>
+                            <path d="M 500 95 L 500 390" stroke="#C8102E" stroke-width="5.5" class="map-line line-verified"/>
+                            <path d="M 500 390 Q 400 450, 320 500" stroke="#FF4B63" stroke-width="2.5" stroke-dasharray="5,4" class="map-line line-verified"/>
+                            <path d="M 500 390 Q 600 450, 680 500" stroke="#FF4B63" stroke-width="2.5" stroke-dasharray="5,4" class="map-line line-verified"/>
+                            <path d="M 500 390 Q 280 410, 90 460" stroke="#64748B" stroke-width="2" stroke-dasharray="5,5" class="map-line line-proposed"/>
+                            <path d="M 500 390 Q 720 410, 910 460" stroke="#64748B" stroke-width="2" stroke-dasharray="5,5" class="map-line line-proposed"/>
+
+                            <!-- Moving transit vehicles -->
+                            <g class="transit-vehicle">
+                                <text class="map-transit-truck" x="-9" y="8">🚚</text>
+                                <animateMotion dur="4.2s" repeatCount="indefinite"><mpath href="#pathKhannaBaddi"/></animateMotion>
+                            </g>
+                            <g class="transit-vehicle">
+                                <text class="map-transit-truck" x="-9" y="8">🚚</text>
+                                <animateMotion dur="4.8s" repeatCount="indefinite"><mpath href="#pathKarnalBaddi"/></animateMotion>
+                            </g>
+                            <g class="line-haul-truck">
+                                <text class="map-transit-truck map-transit-truck-large" x="-12" y="9">🚛</text>
+                                <animateMotion dur="5.5s" repeatCount="indefinite"><mpath href="#pathLineHaul"/></animateMotion>
+                            </g>
+                            <g class="transit-vehicle">
+                                <text class="map-transit-truck map-transit-truck-small" x="-7" y="6">🚚</text>
+                                <animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#pathTriCity"/></animateMotion>
+                            </g>
+                            <g class="transit-vehicle">
+                                <text class="map-transit-truck map-transit-truck-small" x="-7" y="6">🚚</text>
+                                <animateMotion dur="2.8s" repeatCount="indefinite"><mpath href="#pathNcrGgn"/></animateMotion>
+                            </g>
+                            <g class="transit-vehicle">
+                                <text class="map-transit-truck map-transit-truck-small" x="-7" y="6">🚚</text>
+                                <animateMotion dur="3.0s" repeatCount="indefinite"><mpath href="#pathNcrNoida"/></animateMotion>
+                            </g>
+
+                            <!-- Radar pulses -->
+                            <circle cx="500" cy="95" r="16" fill="none" stroke="#C8102E" stroke-width="2.5" class="radar-pulse-ring"/>
+                            <circle cx="500" cy="390" r="16" fill="none" stroke="#C8102E" stroke-width="2.5" class="radar-pulse-ring"/>
+                            <circle cx="270" cy="210" r="12" fill="none" stroke="#10B981" stroke-width="1.5" class="radar-pulse-ring"/>
+
+                            <!-- Sourcing nodes -->
+                            <g class="geo-node node-sourcing" data-id="khanna" transform="translate(130, 120)">
+                                <circle r="10" fill="#D4A843" stroke="#FFF" stroke-width="2"/>
+                                <rect x="-85" y="16" width="170" height="34" class="map-node-badge-rect" stroke="#D4A843"/>
+                                <text y="31" text-anchor="middle" fill="#D4A843" class="map-node-title">Khanna Mandi</text>
+                                <text y="43" text-anchor="middle" class="map-node-sub">Punjab Grain Origin (3,500 MT)</text>
+                            </g>
+                            <g class="geo-node node-sourcing" data-id="karnal" transform="translate(160, 320)">
+                                <circle r="10" fill="#D4A843" stroke="#FFF" stroke-width="2"/>
+                                <rect x="-85" y="16" width="170" height="34" class="map-node-badge-rect" stroke="#D4A843"/>
+                                <text y="31" text-anchor="middle" fill="#D4A843" class="map-node-title">Karnal Mandi</text>
+                                <text y="43" text-anchor="middle" class="map-node-sub">Haryana Grain Origin (2,200 MT)</text>
+                            </g>
+
+                            <!-- Baddi central mill -->
+                            <g class="geo-node node-verified node-mill" data-id="baddi" transform="translate(500, 95)">
+                                <circle r="28" fill="url(#hubGlowRed)"/>
+                                <circle r="16" fill="#C8102E" stroke="#FFD700" stroke-width="2.5"/>
+                                <circle cx="0" cy="0" r="5" fill="#FFD700"/>
+                                <rect x="-115" y="-55" width="230" height="40" class="map-node-badge-rect" stroke="#FFD700" stroke-width="1.5"/>
+                                <text y="-37" text-anchor="middle" fill="#FFD700" class="map-node-title" font-size="12.5" font-weight="800">BADDI CHAKKI MILL (HP)</text>
+                                <text y="-23" text-anchor="middle" fill="#CBD5E1" class="map-node-sub">Make-to-Order Central Grinding Hub</text>
+                            </g>
+
+                            <!-- Chandigarh Tri-City -->
+                            <g class="geo-node node-verified" data-id="tricity" transform="translate(270, 210)">
+                                <circle r="9" fill="#10B981" stroke="#FFF" stroke-width="2"/>
+                                <rect x="-85" y="16" width="170" height="34" class="map-node-badge-rect" stroke="#10B981"/>
+                                <text y="31" text-anchor="middle" fill="#10B981" class="map-node-title">Chandigarh Tri-City</text>
+                                <text y="43" text-anchor="middle" class="map-node-sub">Direct e-Van Corridor (42 km)</text>
+                            </g>
+
+                            <!-- Delhi Central Cross-Dock -->
+                            <g class="geo-node node-verified node-hub" data-id="delhi" transform="translate(500, 390)">
+                                <circle r="26" fill="url(#hubGlowRed)"/>
+                                <circle r="15" fill="#C8102E" stroke="#FFF" stroke-width="2.5"/>
+                                <rect x="-4.5" y="-4.5" width="9" height="9" fill="#FFF" rx="1.5"/>
+                                <rect x="-120" y="24" width="240" height="40" class="map-node-badge-rect" stroke="#FFF" stroke-width="1.5"/>
+                                <text y="41" text-anchor="middle" fill="#FFF" class="map-node-title" font-size="12" font-weight="800">DELHI CENTRAL CROSS-DOCK</text>
+                                <text y="54" text-anchor="middle" fill="#CBD5E1" class="map-node-sub">Narela / Bawana Staging Terminal</text>
+                            </g>
+
+                            <!-- NCR delivery spokes -->
+                            <g class="geo-node node-verified" data-id="gurugram" transform="translate(320, 500)">
+                                <circle r="8" fill="#FF4B63" stroke="#FFF" stroke-width="2"/>
+                                <rect x="-95" y="16" width="190" height="34" class="map-node-badge-rect" stroke="#FF4B63"/>
+                                <text y="31" text-anchor="middle" fill="#FF4B63" class="map-node-title">Gurugram Gated Communities</text>
+                                <text y="43" text-anchor="middle" class="map-node-sub">DLF / Golf Course Cluster Drops</text>
+                            </g>
+                            <g class="geo-node node-verified" data-id="noida" transform="translate(680, 500)">
+                                <circle r="8" fill="#FF4B63" stroke="#FFF" stroke-width="2"/>
+                                <rect x="-95" y="16" width="190" height="34" class="map-node-badge-rect" stroke="#FF4B63"/>
+                                <text y="31" text-anchor="middle" fill="#FF4B63" class="map-node-title">Noida Expressway Cluster</text>
+                                <text y="43" text-anchor="middle" class="map-node-sub">High-Rise Residential Sectors</text>
+                            </g>
+
+                            <!-- Proposed Expansion Nodes -->
+                            <g class="geo-node node-proposed" data-id="jaipur" transform="translate(90, 460)">
+                                <circle r="8" fill="#334155" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="2,2"/>
+                                <rect x="-80" y="-44" width="160" height="32" class="map-node-badge-rect" stroke="#64748B" stroke-dasharray="2,2"/>
+                                <text y="-29" text-anchor="middle" fill="#94A3B8" class="map-node-title">Jaipur Spoke [Phase 2]</text>
+                                <text y="-18" text-anchor="middle" fill="#64748B" class="map-node-sub">Rajasthan Spoke Terminal</text>
+                            </g>
+                            <g class="geo-node node-proposed" data-id="lucknow" transform="translate(910, 460)">
+                                <circle r="8" fill="#334155" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="2,2"/>
+                                <rect x="-80" y="-44" width="160" height="32" class="map-node-badge-rect" stroke="#64748B" stroke-dasharray="2,2"/>
+                                <text y="-29" text-anchor="middle" fill="#94A3B8" class="map-node-title">Lucknow Spoke [Phase 3]</text>
+                                <text y="-18" text-anchor="middle" fill="#64748B" class="map-node-sub">UP Central Regional Spoke</text>
+                            </g>
+                        </svg>
+                    </div>
+
+                    <div class="map-telemetry-hud" id="mapTelemetryHud">
+                        <div class="hud-header">
+                            <div>
+                                <span class="hud-status-badge" id="hudBadge">Operational Phase 1</span>
+                                <h4 class="hud-title" id="hudTitle">Baddi Chakki Mill (Himachal Pradesh)</h4>
+                            </div>
+                            <div style="font-size:0.8rem;color:#94A3B8;">
+                                Live Status: <strong style="color:var(--green-fresh);" id="hudStatusLive">Active Dispatch Stream</strong>
+                            </div>
+                        </div>
+
+                        <div class="hud-stats-row">
+                            <div class="hud-stat-cell">
+                                <span>Facility Role:</span>
+                                <strong id="hudRole">Central Make-to-Order Mill & Silo Buffer</strong>
+                            </div>
+                            <div class="hud-stat-cell">
+                                <span>Daily Throughput:</span>
+                                <strong id="hudCapacity">18.5 MT / Day (Cold Emery Grinding)</strong>
+                            </div>
+                            <div class="hud-stat-cell">
+                                <span>Transit Lead Time:</span>
+                                <strong id="hudLeadTime">5.5 Hours Transit to Delhi Hub</strong>
+                            </div>
+                            <div class="hud-stat-cell">
+                                <span>Inventory Regime:</span>
+                                <strong id="hudInventory">60-90 Days Grain / &lt;12h Finished Flour</strong>
+                            </div>
+                        </div>
+
+                        <p id="hudDesc" style="font-size:0.88rem;color:#CBD5E1;line-height:1.5;">
+                            Cold emery stone milling batteries running below 38°C to protect wheat germ nutrients and vital gluten structure. Production batches are scheduled strictly against confirmed consumer app subscriptions.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== KPI COCKPIT & LIVE SENSITIVITY SIMULATOR ==================== -->
+        <section id="dashboard" class="section" style="background:#FFF;">
+            <div class="container">
+                <div class="section-meta reveal-on-scroll">
+                    <span class="eyebrow-pill">Performance Metrics</span>
+                    <h2 class="section-title">SCM KPI Cockpit & Sensitivity Simulator</h2>
+                    <p class="section-subtitle">Real-time mathematical simulator modeling how subscription volume share, FTL truck utilization, and society drop density impact logistics unit economics.</p>
+                </div>
+
+                <div class="kpi-cockpit reveal-on-scroll">
+                    <div class="kpi-cockpit-grid">
+                        <div class="kpi-gauge-card">
+                            <span class="kgc-tag">Service</span>
+                            <div class="kgc-val">98.5%</div>
+                            <div class="kgc-title">Order Fulfilment Rate</div>
+                            <div class="kgc-target">Target: &gt;98.0%</div>
+                        </div>
+                        <div class="kpi-gauge-card">
+                            <span class="kgc-tag">Punctuality</span>
+                            <div class="kgc-val">96.0%</div>
+                            <div class="kgc-title">On-Time Delivery Rate</div>
+                            <div class="kgc-target">Target: &gt;95.0%</div>
+                        </div>
+                        <div class="kpi-gauge-card">
+                            <span class="kgc-tag">Freshness</span>
+                            <div class="kgc-val">2.5 Days</div>
+                            <div class="kgc-title">Days of Supply (DOS)</div>
+                            <div class="kgc-target">Target: &lt;3.0 Days</div>
+                        </div>
+                        <div class="kpi-gauge-card">
+                            <span class="kgc-tag">Speed</span>
+                            <div class="kgc-val">36 Hours</div>
+                            <div class="kgc-title">Order Cycle Time (OCT)</div>
+                            <div class="kgc-target">Target: &lt;48 Hours</div>
+                        </div>
+                        <div class="kpi-gauge-card">
+                            <span class="kgc-tag">Cost</span>
+                            <div class="kgc-val">10.8%</div>
+                            <div class="kgc-title">Logistics Cost / Sales</div>
+                            <div class="kgc-target">Target: &lt;11.5%</div>
+                        </div>
+                    </div>
+
+                    <!-- Sensitivity Simulator -->
+                    <div class="sim-container">
+                        <div class="sim-grid">
+                            <div class="sim-inputs">
+                                <div>
+                                    <h4 style="font-family:var(--font-heading);font-size:1.3rem;color:var(--gold-bright);margin-bottom:6px;">Unit Economics Sensitivity Engine</h4>
+                                    <p style="font-size:0.85rem;color:rgba(255,255,255,0.7);margin:0;">Adjust operational parameters to simulate real-time freight and inventory outcomes.</p>
+                                </div>
+                                <div class="sim-field">
+                                    <label><span>Subscription Volume Share:</span><strong id="valSubMix" style="color:var(--gold-bright);">75%</strong></label>
+                                    <input type="range" id="sliderSubMix" min="20" max="95" value="75" class="sim-slider">
+                                </div>
+                                <div class="sim-field">
+                                    <label><span>Line-Haul FTL Truck Fill Rate:</span><strong id="valTruckUtil" style="color:var(--gold-bright);">85%</strong></label>
+                                    <input type="range" id="sliderTruckUtil" min="40" max="100" value="85" class="sim-slider">
+                                </div>
+                                <div class="sim-field">
+                                    <label><span>Society Drop Batch Consolidation:</span><strong id="valSocietyShare" style="color:var(--gold-bright);">45%</strong></label>
+                                    <input type="range" id="sliderSocietyShare" min="5" max="80" value="45" class="sim-slider">
+                                </div>
+                            </div>
+
+                            <div class="sim-out-tiles">
+                                <div class="sot-card">
+                                    <span>Simulated Logistics Cost:</span>
+                                    <strong id="simLogisticsCost">10.4%</strong>
+                                    <small id="simCostStatus">Optimal Gross Margin Health</small>
+                                </div>
+                                <div class="sot-card">
+                                    <span>Finished Flour DOS:</span>
+                                    <strong id="simDOS">2.3 Days</strong>
+                                    <small id="simDosStatus">Airtight Freshness Maintained</small>
+                                </div>
+                                <div class="sot-card">
+                                    <span>Estimated Freight Cost:</span>
+                                    <strong id="simCostPerKg">₹ 6.95 / kg</strong>
+                                    <small>vs. ₹14/kg individual parcel</small>
+                                </div>
+                                <div class="sot-card">
+                                    <span>Milling Forecast Error:</span>
+                                    <strong id="simWmape">9.2%</strong>
+                                    <small>Predictable Daily Batch</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 5X5 RISK ASSESSMENT HEATMAP ==================== -->
+        <section id="risks" class="section">
+            <div class="container">
+                <div class="section-meta reveal-on-scroll">
+                    <span class="eyebrow-pill">Resilience Architecture</span>
+                    <h2 class="section-title">5 × 5 Supply Chain Risk Severity Matrix</h2>
+                    <p class="section-subtitle">Click on any risk pin (R1–R8) to inspect active preventive protocols and contingency triggers.</p>
+                </div>
+
+                <div class="bento-grid reveal-on-scroll">
+                    <!-- Visual Heatmap -->
+                    <div class="bento-card col-6 risk-matrix-card">
+                        <div class="risk-matrix-heading">
+                            <div>
+                                <span class="risk-kicker">SUPPLY CHAIN RESILIENCE</span>
+                                <h4>Interactive risk heatmap</h4>
+                                <p>Select a marker to see its response plan.</p>
+                            </div>
+                            <span class="risk-matrix-scale">5 × 5 <span>score</span></span>
+                        </div>
+
+                        <div class="risk-matrix-layout" role="group" aria-label="Risk matrix with likelihood on the vertical axis and impact on the horizontal axis">
+                            <div class="risk-y-axis" aria-hidden="true">
+                                <span class="risk-axis-word">LIKELIHOOD</span>
+                                <span>5</span><span>4</span><span>3</span><span>2</span><span>1</span>
+                            </div>
+                            <div class="risk-matrix-main">
+                                <div class="risk-matrix-grid" role="group" aria-label="Likelihood and impact score grid">
+                                    <div class="risk-cell risk-level-moderate" aria-label="Likelihood 5, impact 1"></div>
+                                    <div class="risk-cell risk-level-high" aria-label="Likelihood 5, impact 2"></div>
+                                    <div class="risk-cell risk-level-critical" aria-label="Likelihood 5, impact 3"><button class="risk-pin pin-crit" data-risk="R5" aria-label="View risk R5">R5</button></div>
+                                    <div class="risk-cell risk-level-critical" aria-label="Likelihood 5, impact 4"><button class="risk-pin pin-crit" data-risk="R2" aria-label="View risk R2">R2</button></div>
+                                    <div class="risk-cell risk-level-critical" aria-label="Likelihood 5, impact 5"></div>
+
+                                    <div class="risk-cell risk-level-low" aria-label="Likelihood 4, impact 1"></div>
+                                    <div class="risk-cell risk-level-moderate" aria-label="Likelihood 4, impact 2"><button class="risk-pin pin-med" data-risk="R7" aria-label="View risk R7">R7</button></div>
+                                    <div class="risk-cell risk-level-high" aria-label="Likelihood 4, impact 3"><button class="risk-pin pin-high" data-risk="R1" aria-label="View risk R1">R1</button><button class="risk-pin pin-high" data-risk="R3" aria-label="View risk R3">R3</button></div>
+                                    <div class="risk-cell risk-level-critical" aria-label="Likelihood 4, impact 4"><button class="risk-pin pin-crit" data-risk="R4" aria-label="View risk R4">R4</button></div>
+                                    <div class="risk-cell risk-level-critical" aria-label="Likelihood 4, impact 5"></div>
+
+                                    <div class="risk-cell risk-level-low" aria-label="Likelihood 3, impact 1"></div>
+                                    <div class="risk-cell risk-level-moderate" aria-label="Likelihood 3, impact 2"><button class="risk-pin pin-med" data-risk="R6" aria-label="View risk R6">R6</button></div>
+                                    <div class="risk-cell risk-level-moderate" aria-label="Likelihood 3, impact 3"><button class="risk-pin pin-med" data-risk="R8" aria-label="View risk R8">R8</button></div>
+                                    <div class="risk-cell risk-level-high" aria-label="Likelihood 3, impact 4"></div>
+                                    <div class="risk-cell risk-level-critical" aria-label="Likelihood 3, impact 5"></div>
+
+                                    <div class="risk-cell risk-level-low" aria-label="Likelihood 2, impact 1"></div>
+                                    <div class="risk-cell risk-level-low" aria-label="Likelihood 2, impact 2"></div>
+                                    <div class="risk-cell risk-level-moderate" aria-label="Likelihood 2, impact 3"></div>
+                                    <div class="risk-cell risk-level-high" aria-label="Likelihood 2, impact 4"></div>
+                                    <div class="risk-cell risk-level-high" aria-label="Likelihood 2, impact 5"></div>
+
+                                    <div class="risk-cell risk-level-low" aria-label="Likelihood 1, impact 1"></div>
+                                    <div class="risk-cell risk-level-low" aria-label="Likelihood 1, impact 2"></div>
+                                    <div class="risk-cell risk-level-low" aria-label="Likelihood 1, impact 3"></div>
+                                    <div class="risk-cell risk-level-moderate" aria-label="Likelihood 1, impact 4"></div>
+                                    <div class="risk-cell risk-level-moderate" aria-label="Likelihood 1, impact 5"></div>
+                                </div>
+                                <div class="risk-x-axis" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div>
+                                <div class="risk-x-title">IMPACT <span>LOW → HIGH</span></div>
+                            </div>
+                        </div>
+
+                        <div class="risk-legend" aria-label="Risk severity legend">
+                            <span><i class="legend-swatch legend-low"></i>Low</span>
+                            <span><i class="legend-swatch legend-moderate"></i>Moderate</span>
+                            <span><i class="legend-swatch legend-high"></i>High</span>
+                            <span><i class="legend-swatch legend-critical"></i>Critical</span>
+                        </div>
+                    </div>
+
+                    <!-- Selected Risk Profile Card -->
+                    <div class="bento-card col-6" id="riskActiveCard">
+                        <span class="freshness-pill" id="racSeverity" style="background:#FEE2E2;color:#991B1B;">Critical Risk · Score 20/25</span>
+                        <h3 id="racTitle" style="margin-top:10px;font-size:1.3rem;">R2: Raw Wheat Price Volatility & MSP Shock</h3>
+                        <p id="racDesc" style="font-size:0.92rem;color:var(--text-secondary);margin:12px 0;">Government shifts in wheat MSP, terminal heat stress events during harvest, or export restrictions causing mandi prices to spike 25–40%.</p>
+                        
+                        <div style="background:var(--surface-subtle);padding:14px;border-radius:10px;margin-bottom:12px;border:1px solid var(--border-card);">
+                            <strong style="font-size:0.8rem;color:var(--green-fresh);display:block;text-transform:uppercase;">Mitigation Protocol:</strong>
+                            <p id="racMitigation" style="font-size:0.86rem;color:var(--text-primary);margin-top:4px;">Procure 60–90 days of high-protein wheat grain during the peak post-harvest arrival window (April–June) when wholesale prices are lowest. Maintain forward contracts with audited Punjab/Haryana FPOs.</p>
+                        </div>
+
+                        <div style="background:var(--surface-subtle);padding:14px;border-radius:10px;border:1px solid var(--border-card);">
+                            <strong style="font-size:0.8rem;color:var(--red-brand);display:block;text-transform:uppercase;">Contingency Trigger:</strong>
+                            <p id="racContingency" style="font-size:0.86rem;color:var(--text-primary);margin-top:4px;">Activate pre-qualified secondary sourcing pipeline in Madhya Pradesh (Sehore/Vidisha Sharbati mandis) via direct container rail freight.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SC DESIGN LAB: RUBRIC DELIVERABLES ==================== -->
+        <section id="design-lab" class="section design-lab-section">
+            <div class="container">
+                <div class="section-meta reveal-on-scroll">
+                    <span class="eyebrow-pill pill-gold">Project Model · Assumptions &amp; Decisions</span>
+                    <h2 class="section-title">Supply Chain Design Lab</h2>
+                    <p class="section-subtitle">A compact, reviewable model connecting the customer promise to sourcing, network design, service, cost, risk and performance.</p>
+                </div>
+
+                <div class="design-fit-alert reveal-on-scroll">
+                    <span class="design-alert-icon">!</span>
+                    <div>
+                        <strong>Course eligibility check</strong>
+                    <p>The supplied brief lists fashion, apparel, cosmetics/personal care, lifestyle and accessories. Annapoorna is an atta concept, so the current brand category does not match that list. The map and process here model Annapoorna; they are not a sourced reverse-engineering of an eligible existing brand. Get instructor approval or switch to an eligible category before submitting.</p>
+                    </div>
+                    <a href="#project-notes">Review project notes</a>
+                </div>
+
+                <div class="design-overview-grid reveal-on-scroll">
+                    <article class="design-overview-card design-overview-brand">
+                        <span class="design-kicker">STEP 4 · REPLICA BRAND</span>
+                        <h3>Annapoorna</h3>
+                        <p>Direct-to-consumer, fresh-milled whole wheat and multigrain flour, positioned around freshness, traceability and convenient doorstep delivery.</p>
+                        <div class="design-chip-row"><span>Focused differentiation</span><span>Hybrid supply chain</span></div>
+                        <div class="design-meta-line"><span>Promise</span><strong>48–72h NCR model target</strong></div>
+                        <div class="design-meta-line"><span>Range</span><strong>4 flour variants · 1 / 5 / 10 kg packs</strong></div>
+                    </article>
+                    <article class="design-overview-card">
+                        <span class="design-kicker">CUSTOMER PERSONA · MODEL</span>
+                        <div class="persona-head"><div class="persona-avatar">AM</div><div><h3>Ananya Mehta</h3><span>Urban NCR · household of four</span></div></div>
+                        <p>Values dependable quality, clear ingredient and batch information, and a reliable delivery window. Reorders a family pack monthly and prefers digital payment.</p>
+                        <div class="persona-needs"><span>Quality</span><span>Traceability</span><span>Convenience</span></div>
+                        <small class="persona-market-note">Pilot serviceable audience: 60,000 NCR households · planning assumption</small>
+                    </article>
+                    <article class="design-overview-card design-overview-strategy">
+                        <span class="design-kicker">STRATEGIC FIT</span>
+                        <h3>Freshness-led differentiation</h3>
+                        <p>Customer need → dependable fresh flour → small-batch, order-led milling → low finished-goods dwell → OTIF, freshness and contribution targets.</p>
+                        <div class="design-fit-meter"><span style="width:78%"></span></div>
+                        <small>Efficient upstream grain buffers + responsive downstream milling and delivery.</small>
+                    </article>
+                </div>
+
+                <div class="design-subhead reveal-on-scroll">
+                    <div><span class="design-kicker">STEP 1 · ANALYTICAL TOOLS</span><h3>Category strategy snapshot</h3></div>
+                    <span class="assumption-stamp">Illustrative analysis · validate with evidence</span>
+                </div>
+                <div class="design-analysis-grid reveal-on-scroll">
+                    <article class="design-analysis-card"><span class="analysis-mark">S</span><h4>Strengths</h4><p>Direct sourcing concept, made-to-order milling, lot-level traceability and a narrow regional launch.</p></article>
+                    <article class="design-analysis-card"><span class="analysis-mark analysis-weak">W</span><h4>Weaknesses</h4><p>Single central mill, high fixed-asset needs, cold-chain-like freshness promise and unvalidated unit economics.</p></article>
+                    <article class="design-analysis-card"><span class="analysis-mark analysis-opportunity">O</span><h4>Opportunities</h4><p>Recurring household subscriptions, society-level order consolidation and regional multigrain extensions.</p></article>
+                    <article class="design-analysis-card"><span class="analysis-mark analysis-threat">T</span><h4>Threats</h4><p>Wheat price and harvest variability, entrenched brands, delivery-density risk and packaging compliance changes.</p></article>
+                </div>
+                <div class="porter-strip reveal-on-scroll" aria-label="Porter's Five Forces snapshot">
+                    <div><span>01</span><strong>Rivalry</strong><small>High · established atta brands</small></div>
+                    <div><span>02</span><strong>Buyer power</strong><small>High · many close substitutes</small></div>
+                    <div><span>03</span><strong>Supplier power</strong><small>Medium · seasonal quality lots</small></div>
+                    <div><span>04</span><strong>Substitutes</strong><small>Medium · local chakki / other grains</small></div>
+                    <div><span>05</span><strong>New entrants</strong><small>Medium · brand easy, trust harder</small></div>
+                </div>
+
+                <div class="design-subhead reveal-on-scroll">
+                    <div><span class="design-kicker">STEP 4 · DEMAND &amp; VOLUME</span><h3>Bottom-up launch scenario</h3></div>
+                    <span class="assumption-stamp">Planning assumptions · not observed sales</span>
+                </div>
+                <div class="demand-planner reveal-on-scroll">
+                    <div class="demand-controls">
+                        <p>Set a monthly qualified-site-visit assumption and conversion rate. The model uses one 5 kg pack per converted order for a simple first-year volume estimate.</p>
+                        <label for="planTraffic">Qualified visits / month <output id="planTrafficValue">18,000</output></label>
+                        <input id="planTraffic" type="range" min="5000" max="50000" step="1000" value="18000">
+                        <label for="planConversion">Order conversion <output id="planConversionValue">3.5%</output></label>
+                        <input id="planConversion" type="range" min="1" max="6" step="0.1" value="3.5">
+                        <small>Formula: qualified visits × conversion = monthly orders; orders × 5 kg × 12 = annual volume. Market sizing: 60,000 NCR households × ₹345 per monthly pack.</small>
+                    </div>
+                    <div class="demand-results">
+                        <div><span>Scenario orders / month</span><strong id="planOrders">630</strong></div>
+                        <div><span>Year 1 volume</span><strong id="planAnnualVolume">37.8 t</strong></div>
+                        <div><span>Annual order revenue</span><strong id="planAnnualRevenue">₹26.1L</strong></div>
+                        <div><span>Modeled market / month</span><strong id="planMarketSize">₹2.07Cr</strong></div>
+                    </div>
+                </div>
+
+                <div class="bonus-inventory-card reveal-on-scroll">
+                    <div class="bonus-inventory-copy">
+                        <span class="design-kicker">OPTIONAL BONUS · HERO SKU INVENTORY</span>
+                        <h3>Classic 5 kg · ABC, safety stock &amp; reorder point</h3>
+                        <p>Illustrative 95% service-level model using the order scenario above. Assumes one pack per order, a seven-day grain replenishment lead time and demand deviation as set below.</p>
+                        <div class="abc-list"><span class="abc-a"><b>A</b> Classic 5 kg · 65% value</span><span class="abc-b"><b>B</b> Multigrain + Low-GI · 30%</span><span class="abc-c"><b>C</b> Millet mix · 5%</span></div>
+                        <small>ABC mix is an assumption until SKU sales data is available.</small>
+                    </div>
+                    <div class="inventory-controls">
+                        <label for="inventoryLead">Supplier lead time <output id="inventoryLeadValue">7 days</output></label>
+                        <input id="inventoryLead" type="range" min="3" max="14" value="7">
+                        <label for="inventoryVariability">Daily demand deviation <output id="inventoryVariabilityValue">5 packs</output></label>
+                        <input id="inventoryVariability" type="range" min="1" max="12" value="5">
+                        <div class="inventory-results"><div><span>Safety stock</span><strong id="inventorySafetyStock">22 packs</strong></div><div><span>Reorder point</span><strong id="inventoryReorderPoint">169 packs</strong></div><div><span>Launch grain cover · 60 days</span><strong id="inventoryLaunchStock">6,410 kg</strong></div></div>
+                        <small>Formula: safety stock = 1.65 × daily deviation × √lead time; reorder point = average daily demand × lead time + safety stock. Pack-equivalent grain; milling yield loss excluded.</small>
+                    </div>
+                </div>
+
+                <div class="design-subhead reveal-on-scroll">
+                    <div><span class="design-kicker">STEP 6.2 · BACKEND</span><h3>Weighted supplier shortlists</h3></div>
+                    <span class="assumption-stamp">Desk-screen candidates · RFQs and samples still required</span>
+                </div>
+                <div class="supplier-scorecard reveal-on-scroll">
+                    <div class="supplier-toolbar">
+                        <div class="supplier-tabs" role="tablist" aria-label="Supplier input categories">
+                            <button class="supplier-tab active" type="button" role="tab" aria-selected="true" data-supplier-input="wheat">Wheat grain</button>
+                            <button class="supplier-tab" type="button" role="tab" aria-selected="false" data-supplier-input="multigrain">Multigrain ingredients</button>
+                            <button class="supplier-tab" type="button" role="tab" aria-selected="false" data-supplier-input="packaging">Barrier packaging</button>
+                        </div>
+                        <div class="supplier-weight-note">Cost 30% · Quality 25% · Lead time 20% · Capacity 15% · Proximity / risk 10%</div>
+                    </div>
+                    <div class="supplier-table-wrap">
+                        <table class="supplier-table">
+                            <thead><tr><th>Candidate / location</th><th>Material / evidence</th><th>Contact</th><th>Cost</th><th>Quality</th><th>Lead</th><th>Capacity</th><th>Proximity</th><th>Weighted / 10</th><th>Role</th></tr></thead>
+                            <tbody id="supplierTableBody">
+                                <tr><td>KG Enterprises · Rajpura, Punjab</td><td>Food grains; wheat quote to confirm</td><td><a href="https://kgenterprises.co.in/" target="_blank" rel="noopener">Website / quote</a></td><td>8</td><td>7</td><td>8</td><td>8</td><td>10</td><td>8.0</td><td><span class="supplier-role primary">Primary</span></td></tr>
+                                <tr><td>FreshWay · Sonipat, Haryana</td><td>Farmer-sourced grains and pulses</td><td><a href="https://fresh-way.in/" target="_blank" rel="noopener">Website / enquiry</a></td><td>8</td><td>7</td><td>8</td><td>7</td><td>9</td><td>7.7</td><td><span class="supplier-role backup">Backup</span></td></tr>
+                                <tr><td>Allana · India</td><td>Wheat and food grains; bulk enquiries</td><td><a href="https://allana.com/wheat-grains/" target="_blank" rel="noopener">Contact page</a></td><td>6</td><td>9</td><td>7</td><td>10</td><td>5</td><td>7.5</td><td><span class="supplier-role backup">Backup</span></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="supplier-footnote">Scores are provisional desk-screen estimates based on public product capability and location, not supplier quotations, certifications or completed audits. Validate price, MOQ, credit, lead-time performance and sample quality before awarding any contract.</p>
+                </div>
+
+                <div class="design-subhead reveal-on-scroll">
+                    <div><span class="design-kicker">STEP 3 + STEP 6.3 · NETWORK DESIGN</span><h3>Three flows, one operating model</h3></div>
+                    <span class="assumption-stamp">North India pilot topology</span>
+                </div>
+                <div class="flow-design-card reveal-on-scroll">
+                    <div class="flow-legend">
+                        <span><i class="flow-swatch material"></i>Material · solid</span>
+                        <span><i class="flow-swatch information"></i>Information · dashed</span>
+                        <span><i class="flow-swatch financial"></i>Financial · dotted</span>
+                        <span><i class="flow-swatch reverse"></i>Returns · reverse route</span>
+                    </div>
+                    <div class="flow-lane"><span class="flow-lane-label">MATERIAL</span><div class="flow-route"><b>Khanna / Karnal grain</b><i></i><b>Baddi mill + silos</b><i></i><b>Delhi cross-dock</b><i></i><b>NCR home</b></div></div>
+                    <div class="flow-lane info-lane"><span class="flow-lane-label">INFORMATION · TWO-WAY</span><div class="flow-route"><b>FPO lot / QA data</b><i></i><b>Mill batch plan</b><i></i><b>OMS / courier scan</b><i></i><b>Customer order / feedback</b></div></div>
+                    <div class="flow-lane finance-lane"><span class="flow-lane-label">FINANCIAL · REVERSE</span><div class="flow-route"><b>Supplier payment</b><i></i><b>Mill / packer settlement</b><i></i><b>Brand order ledger</b><i></i><b>Customer payment</b></div></div>
+                    <div class="flow-lane reverse-lane"><span class="flow-lane-label">REVERSE</span><div class="flow-route"><b>Customer issue</b><i></i><b>Support + pickup</b><i></i><b>Quarantine / QC</b><i></i><b>Refund or replacement</b></div></div>
+                    <div class="network-design-notes">
+                        <div><span>Inventory decoupling</span><strong>60–90 days raw grain at silos · &lt;12 hours finished flour target at dispatch</strong></div>
+                        <div><span>Year 1 network</span><strong>One Baddi mill, Delhi NCR cross-dock, direct Tri-City delivery</strong></div>
+                        <div><span>Year 3 trigger</span><strong>Add a regional spoke only after order density and service-cost thresholds are met</strong></div>
+                        <div><span>Technology stack</span><strong>Storefront + OMS, mill batch plan, 3PL WMS, courier tracking, CRM and demand forecast</strong></div>
+                    </div>
+                    <div class="flow-timeline" aria-label="Procurement to delivery timeline"><span>PROCUREMENT · 7–10 DAYS</span><i></i><span>PRODUCTION · SAME DAY</span><i></i><span>ORDER PROCESSING · &lt;24H</span><i></i><span>DELIVERY · 48–72H NCR / 3–5D OTHER</span></div>
+                    <div class="intermediary-table-wrap"><table class="intermediary-table"><thead><tr><th>Intermediary / node</th><th>Role in the model</th><th>Evidence / status</th></tr></thead><tbody>
+                        <tr><td>FPO / grain trader</td><td>Aggregate lots, provide crop and lot quality records, ship to mill.</td><td>Supplier directory / company pages linked below; supplier relationship not contracted.</td></tr>
+                        <tr><td>Baddi mill</td><td>Clean, mill, batch-code and package against planned orders.</td><td>Proposed own-operation design assumption.</td></tr>
+                        <tr><td>Delhi NCR cross-dock</td><td>Sort route batches and hand off to last-mile vehicles with minimal dwell.</td><td>Proposed network node shown on the site map.</td></tr>
+                        <tr><td>Courier / EV delivery partner</td><td>Complete delivery, proof-of-delivery scans, customer updates and return pickup.</td><td>Partner mix and capacity require an RFQ / pilot.</td></tr>
+                        <tr><td>OMS, WMS and payment gateway</td><td>Capture orders, reserve lot/pack, track inventory, settlements and service cases.</td><td>Proposed technology stack; vendors not selected.</td></tr>
+                    </tbody></table></div>
+                </div>
+
+                <div class="design-subhead reveal-on-scroll">
+                    <div><span class="design-kicker">STEP 6.1 + 6.4 · FRONTEND OPERATIONS</span><h3>Order-to-door timeline &amp; service policy</h3></div>
+                    <span class="assumption-stamp">Proposed operating policy · align with actual capability</span>
+                </div>
+                <div class="frontend-grid reveal-on-scroll">
+                    <div class="timeline-card">
+                        <div class="timeline-step"><span>01</span><div><strong>Order capture</strong><small>Website / subscription · confirm address, pack and prepaid or COD</small></div><em>0–2 h</em></div>
+                        <div class="timeline-step"><span>02</span><div><strong>Mill &amp; quality check</strong><small>Batch plan, grain lot verification, grind and seal with batch code</small></div><em>Same day</em></div>
+                        <div class="timeline-step"><span>03</span><div><strong>Pick, pack &amp; dispatch</strong><small>Pack scan, invoice, route allocation and dispatch notification</small></div><em>By next cut-off</em></div>
+                        <div class="timeline-step"><span>04</span><div><strong>Last mile</strong><small>NCR / Tri-City pilot by clustered delivery; other zones use tracked courier</small></div><em>48–72 h NCR</em></div>
+                        <div class="timeline-step"><span>05</span><div><strong>Returns &amp; feedback</strong><small>Support case → pickup / evidence → quarantine QC → replacement or refund</small></div><em>5–7 business days</em></div>
+                    </div>
+                    <div class="policy-card">
+                        <span class="policy-icon">↗</span><h4>Shipping, returns &amp; exchange policy</h4>
+                        <ul>
+                            <li><strong>Delivery:</strong> NCR / Tri-City target 48–72 hours after order confirmation; other serviceable pin codes 3–5 business days. Promise is confirmed at checkout by PIN code.</li>
+                            <li><strong>Payment:</strong> prepaid or COD in eligible PIN codes. COD orders receive address / order confirmation before dispatch.</li>
+                            <li><strong>Issue window:</strong> report a damaged, leaking or incorrect pack within 24 hours with order details and pack photos / batch code.</li>
+                            <li><strong>Food safety:</strong> opened packs are not returned to saleable inventory. Returned packs stay quarantined for quality review and authorized disposal.</li>
+                            <li><strong>Resolution:</strong> after review, arrange a replacement or refund; target refund completion is 5–7 business days after approval.</li>
+                            <li><strong>RTO control:</strong> confirm COD orders, send tracking updates, and use delivery-slot reminders; monitor refusals by PIN code.</li>
+                            <li><strong>Customer service:</strong> log delivery / quality cases in CRM, acknowledge within one business day and feed recurring causes back to demand and quality reviews.</li>
+                        </ul>
+                        <small>Proposed project policy for the model; publish only after operational and legal review.</small>
+                    </div>
+                </div>
+
+                <div class="design-subhead reveal-on-scroll">
+                    <div><span class="design-kicker">MODULE A · COST &amp; UNIT ECONOMICS</span><h3>Per-order contribution model</h3></div>
+                    <span class="assumption-stamp">Illustrative INR scenario · 5 kg family pack</span>
+                </div>
+                <div class="unit-economics-grid reveal-on-scroll">
+                    <div class="unit-table-card">
+                        <div class="unit-table-head"><div><span>PLANNING BASIS</span><strong>₹345 selling price / pack</strong></div><div><span>SC COST / ORDER</span><strong id="costTotal">₹264</strong></div></div>
+                        <div class="cost-column-head"><span>Cost head · monthly below</span><span>₹ / order</span><span>Cost mix</span><span>Share</span></div>
+                        <div class="cost-breakdown" id="costBreakdown">
+                            <div class="cost-row" data-cost="procurement"><span>Procurement + inbound<small class="cost-monthly" id="costMonthly-procurement">₹94,500 / mo</small></span><b>₹150</b><i><em style="width:57%"></em></i><small>57%</small></div>
+                            <div class="cost-row" data-cost="manufacturing"><span>Manufacturing / QC<small class="cost-monthly" id="costMonthly-manufacturing">₹22,050 / mo</small></span><b>₹35</b><i><em style="width:13%"></em></i><small>13%</small></div>
+                            <div class="cost-row" data-cost="warehouse"><span>Warehousing + handling<small class="cost-monthly" id="costMonthly-warehouse">₹5,040 / mo</small></span><b>₹8</b><i><em style="width:3%"></em></i><small>3%</small></div>
+                            <div class="cost-row" data-cost="distribution"><span>Pack + forward ship + RTO<small class="cost-monthly" id="costMonthly-distribution">₹37,800 / mo</small></span><b>₹60</b><i><em style="width:23%"></em></i><small>23%</small></div>
+                            <div class="cost-row" data-cost="technology"><span>Payment + technology<small class="cost-monthly" id="costMonthly-technology">₹6,930 / mo</small></span><b>₹11</b><i><em style="width:4%"></em></i><small>4%</small></div>
+                        </div>
+                        <p class="cost-driver-note">At the baseline, grain sourcing is the largest cost driver; delivery and expected RTO are the next most sensitive levers. Seasonal procurement, tighter route density and fewer COD refusals are the first cost-control tests.</p>
+                        <div class="margin-result"><span>Contribution before marketing</span><strong id="contributionValue">₹81 · 23.5%</strong></div>
+                        <table class="order-unit-table"><thead><tr><th>Per-order unit economics</th><th>INR</th></tr></thead><tbody>
+                            <tr><td>Average selling price · 5 kg pack</td><td id="econRevenue">₹345</td></tr>
+                            <tr><td>Less · grain + manufacturing</td><td id="econProduct">(₹185)</td></tr>
+                            <tr><td>Less · pouch + forward shipping</td><td id="econDelivery">(₹50)</td></tr>
+                            <tr><td>Less · expected returns / RTO</td><td>(₹10)</td></tr>
+                            <tr><td>Less · payment gateway / COD</td><td>(₹5)</td></tr>
+                            <tr><td>Less · warehousing / handling</td><td>(₹8)</td></tr>
+                            <tr><td>Less · technology allocation</td><td>(₹6)</td></tr>
+                            <tr class="order-unit-total"><td>Contribution before marketing</td><td id="econContribution">₹81</td></tr>
+                        </tbody></table>
+                    </div>
+                    <div class="unit-model-controls">
+                        <label for="planFreight">Forward delivery cost / order <output id="planFreightValue">₹35</output></label>
+                        <input id="planFreight" type="range" min="20" max="80" step="1" value="35">
+                        <label for="planSourcing">Wheat + inbound cost / order <output id="planSourcingValue">₹150</output></label>
+                        <input id="planSourcing" type="range" min="120" max="210" step="1" value="150">
+                        <div class="scenario-result"><span>Monthly contribution at demand scenario</span><strong id="monthlyContribution">₹51,030</strong><small>Formula: order revenue − all modeled supply chain costs; excludes marketing, tax and fixed asset costs.</small></div>
+                        <div class="optimization-list"><strong>Three levers to test</strong><span>01 · Grow society drops per route to lower delivery cost.</span><span>02 · Shift repeat subscribers to prepaid to reduce COD refusal / RTO.</span><span>03 · Tender seasonal grain and packaging volumes across primary + backup suppliers.</span></div>
+                    </div>
+                </div>
+
+                <div class="design-subhead reveal-on-scroll">
+                    <div><span class="design-kicker">MODULE B · TOP CONTINGENCIES</span><h3>Three risks with triggers and owners</h3></div>
+                    <a class="design-inline-link" href="#risks">Open the 5 × 5 risk heat map ↓</a>
+                </div>
+                <div class="contingency-grid reveal-on-scroll">
+                    <article><span class="contingency-id">R2 · SUPPLY</span><h4>Wheat price shock</h4><p><b>Trigger:</b> landed quote rises &gt;10% for two weeks. <b>Response:</b> shift up to 20% to an approved backup and re-plan seasonal cover.</p><footer><span>Owner · Procurement lead</span><strong>₹15 / 5 kg pack premium budget*</strong></footer></article>
+                    <article><span class="contingency-id">R4 · QUALITY</span><h4>Moisture / infestation alert</h4><p><b>Trigger:</b> inbound moisture exceeds the 11% intake gate or a lot fails inspection. <b>Response:</b> quarantine, test, reject / replace from backup lot.</p><footer><span>Owner · Quality lead</span><strong>₹25,000 / event reserve*</strong></footer></article>
+                    <article><span class="contingency-id">R5 · PRODUCTION</span><h4>Mill downtime / overheat</h4><p><b>Trigger:</b> a critical chakki is unavailable for &gt;2 hours or hits the thermal stop. <b>Response:</b> route work to standby capacity and notify affected orders.</p><footer><span>Owner · Plant operations</span><strong>₹40,000 / event reserve*</strong></footer></article>
+                </div>
+                <p class="micro-assumption-note">*Illustrative response budgets only. Replace with supplier quotes and actual maintenance / quality costs.</p>
+
+                <div class="design-subhead reveal-on-scroll">
+                    <div><span class="design-kicker">MODULE C · KPI SCORECARD</span><h3>Eight measurable operating targets</h3></div>
+                    <span class="assumption-stamp">Targets are proposed until baseline data exists</span>
+                </div>
+                <div class="kpi-definition-card reveal-on-scroll">
+                    <div class="kpi-table-wrap"><table class="kpi-definition-table"><thead><tr><th>Category</th><th>KPI / formula</th><th>Target</th><th>Data source</th><th>Review</th></tr></thead><tbody>
+                        <tr><td>Service</td><td>Order fill rate = complete orders ÷ accepted orders</td><td>≥98%</td><td>OMS order lines</td><td>Daily</td></tr>
+                        <tr><td>Service</td><td>OTIF = complete orders delivered on promise ÷ delivered orders</td><td>≥95%</td><td>OMS + proof of delivery</td><td>Weekly</td></tr>
+                        <tr><td>Inventory</td><td>Finished flour days of supply = on-hand kg ÷ average daily demand</td><td>&lt;3 days</td><td>WMS + demand plan</td><td>Daily</td></tr>
+                        <tr><td>Cost</td><td>Logistics cost ÷ net sales</td><td>≤11.5%</td><td>Finance ledger + courier bills</td><td>Monthly</td></tr>
+                        <tr><td>Returns</td><td>RTO rate = returned-to-origin orders ÷ dispatched COD orders</td><td>&lt;8%</td><td>Courier scans + OMS</td><td>Weekly</td></tr>
+                        <tr><td>Cash</td><td>Cash-to-cash cycle = inventory days + receivable days − payable days</td><td>&lt;45 days</td><td>Finance + inventory records</td><td>Monthly</td></tr>
+                        <tr><td>Sustainability</td><td>Orders shipped in verified recyclable / reduced-plastic packs</td><td>100% by Year 2</td><td>Packaging specs + purchase records</td><td>Quarterly</td></tr>
+                        <tr><td>Supplier</td><td>Inbound lots accepted on confirmed date ÷ scheduled lots</td><td>≥95%</td><td>PO + receiving log</td><td>Monthly</td></tr>
+                    </tbody></table></div>
+                </div>
+
+                <div class="sustainability-card reveal-on-scroll">
+                    <div><span class="design-kicker">OPTIONAL BONUS · SUSTAINABILITY &amp; CIRCULARITY</span><h3>Design targets to validate</h3><p>These are proposed experiments, not verified sustainability claims.</p></div>
+                    <div class="sustainability-grid">
+                        <article><span>01 · MATERIAL</span><strong>Test a recyclable mono-material barrier pouch</strong><small>Confirm food-contact safety, moisture / oxygen barrier and seal performance before any material switch.</small></article>
+                        <article><span>02 · CARBON</span><strong>Track kg CO₂e per delivered order</strong><small>Collect route distance, vehicle type, fuel / electricity and payload utilization by zone.</small></article>
+                        <article><span>03 · RETURNS</span><strong>Quarantine all food returns</strong><small>Never re-stock opened packs; release sealed returns only after documented traceability and quality checks.</small></article>
+                        <article><span>04 · CIRCULAR LOOP</span><strong>Trial reusable society-drop crates</strong><small>Collect crates on the next scheduled route and track reuse cycles and damage rate.</small></article>
+                    </div>
+                </div>
+
+                <div class="project-notes-grid reveal-on-scroll" id="project-notes">
+                    <article class="project-note-card">
+                        <span class="design-kicker">EVIDENCE &amp; METHOD</span><h3>What is modeled here</h3>
+                        <p>This is a proposed supply chain design, not proof of a live operating business. Capacity, costs, conversion, service targets, supplier roles, policy windows, certifications and risk budgets shown across the site must be tagged as assumptions until supported by records.</p>
+                        <ul><li>Analytical tools: SWOT, Porter’s Five Forces, weighted supplier scoring, cost-share model, unit economics and risk heat map.</li><li>Digital tools evidenced by this site: HTML, CSS, JavaScript, SVG and browser-based scenario controls.</li><li>Strategic references: Fisher product / supply chain fit; Chopra &amp; Meindl network design; Lee’s Triple-A framework.</li></ul>
+                        <div class="source-links">
+                            <a href="https://kgenterprises.co.in/" target="_blank" rel="noopener">KG Enterprises · grain candidate</a>
+                            <a href="https://fresh-way.in/" target="_blank" rel="noopener">FreshWay · grain / pulse candidate</a>
+                            <a href="https://allana.com/wheat-grains/" target="_blank" rel="noopener">Allana · wheat / grain candidate</a>
+                            <a href="https://apeda.gov.in/milletportal/files/Punjab_Millet_Value_Added_Products_Catalogue.pdf" target="_blank" rel="noopener">APEDA · multigrain supplier leads</a>
+                            <a href="https://trendpack.in/" target="_blank" rel="noopener">Trend Pack · pouch candidate</a>
+                            <a href="https://palspack.co.in/" target="_blank" rel="noopener">PalsPack · pouch candidate</a>
+                            <a href="https://www.purityflexpack.com/vacuum-pouches.php" target="_blank" rel="noopener">Purity Flexpack · barrier film candidate</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== TEAM & ACADEMIC CITATIONS ==================== -->
+        <section id="credits" class="section" style="background:#FFF;">
+            <div class="container">
+                <div class="team-deck reveal-on-scroll">
+                    <div class="team-deck-header">
+                        <span class="eyebrow-pill pill-gold">About Us · Term 5 SCM Project</span>
+                        <h3>About Us — Supply Chain Management Group No. 4</h3>
+                        <p style="color:var(--text-secondary);font-size:0.95rem;">Master of Business Administration (MBA) · Academic Group Submission &amp; Deck</p>
+                    </div>
+
+                    <div class="team-chips-row">
+                        <div class="t-chip"><strong>Baidurja Biswas</strong><span>Group 4</span></div>
+                        <div class="t-chip"><strong>Shaurya Sharma</strong><span>Group 4</span></div>
+                        <div class="t-chip"><strong>Snehangsu Saha</strong><span>Group 4</span></div>
+                        <div class="t-chip"><strong>Liash Roy</strong><span>Group 4</span></div>
+                        <div class="t-chip"><strong>Siddhant Morye</strong><span>Group 4</span></div>
+                        <div class="t-chip"><strong>Bhoomika Bansal</strong><span>Group 4</span></div>
+                        <div class="t-chip"><strong>Aashvi Shah</strong><span>Group 4</span></div>
+                        <div class="t-chip"><strong>Anshika Mittal</strong><span>Group 4</span></div>
+                    </div>
+                </div>
+
+                <div class="bento-card col-12 reveal-on-scroll" style="background:#FFF;">
+                    <h4 style="font-family:var(--font-heading);font-size:1.15rem;margin-bottom:12px;">Academic Literature & Reference Frameworks</h4>
+                    <ul style="padding-left:20px;font-size:0.86rem;color:var(--text-secondary);display:flex;flex-direction:column;gap:8px;">
+                        <li><strong>Chopra, S., & Meindl, P. (2016).</strong> <em>Supply Chain Management: Strategy, Planning, and Operation</em> (6th ed.). Pearson. (Order penetration decoupling points & hub-and-spoke models).</li>
+                        <li><strong>Fisher, M. L. (1997).</strong> "What is the right supply chain for your product?" <em>Harvard Business Review</em>. (Functional vs. innovative product supply chain alignment).</li>
+                        <li><strong>Lee, H. L. (2004).</strong> "The Triple-A Supply Chain." <em>Harvard Business Review</em>. (Agility, adaptability, and alignment in volatile agricultural commodities).</li>
+                        <li><strong>ITC Limited Annual Reports (2022–2024).</strong> Foods Business Division. (Comparative benchmarks for Aashirvaad Atta distribution economics).</li>
+                        <li><strong>Food Safety and Standards Authority of India (FSSAI).</strong> Regulations for Whole Wheat Atta, moisture tolerances, and packaging barrier norms.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== E-COMMERCE CHECKOUT MODAL ==================== -->
+    <div class="checkout-backdrop" id="checkoutBackdrop" aria-hidden="true">
+        <section class="checkout-dialog" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+            <button class="checkout-close" id="checkoutClose" type="button" aria-label="Close checkout">&times;</button>
+            <div class="checkout-heading">
+                <span class="eyebrow-pill pill-gold">FRESH FROM OUR CHAKKI</span>
+                <h2 id="checkoutTitle">Complete your order</h2>
+                <p>Choose your pack and delivery details. Prepaid demo or COD where available.</p>
+            </div>
+            <form id="checkoutForm" class="checkout-form">
+                <div class="checkout-product-summary">
+                    <img id="checkoutProductImage" src="assets/product-red-cutout.webp" alt="Selected Annapoorna atta pack">
+                    <div><strong id="checkoutProductName">Annapoorna Classic Chakki Atta</strong><span id="checkoutPackInfo">5 kg Family Pack</span></div>
+                    <strong class="checkout-total" id="checkoutTotal">₹ 345</strong>
+                </div>
+                <div class="checkout-fields">
+                    <label>Full name<input name="name" autocomplete="name" required placeholder="Your name"></label>
+                    <label>Mobile number<input name="phone" type="tel" inputmode="numeric" autocomplete="tel" pattern="[0-9+() -]{8,16}" required placeholder="10-digit number"></label>
+                    <label class="checkout-address">Delivery address<textarea name="address" autocomplete="street-address" rows="2" required placeholder="Flat, street, area"></textarea></label>
+                    <label>PIN code<input name="pincode" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{6}" required placeholder="6-digit PIN"></label>
+                    <label>Quantity<select name="quantity" id="checkoutQuantity"><option value="1">1 pack</option><option value="2">2 packs</option><option value="3">3 packs</option><option value="4">4 packs</option><option value="5">5 packs</option></select></label>
+                    <label>Payment<select name="payment"><option value="Prepaid (demo)">Prepaid (demo)</option><option value="Cash on delivery">Cash on delivery</option></select></label>
+                </div>
+                <div class="checkout-payment-note"><span>✓</span> Eligible prepaid / COD · NCR 48–72h · Other zones 3–5 business days</div>
+                <small class="checkout-demo-note">Prototype checkout only. It records an order request; no payment is collected.</small>
+                <button class="btn btn-primary checkout-submit" type="submit">Place order · <span id="checkoutSubmitTotal">₹ 345</span></button>
+            </form>
+            <div class="checkout-success" id="checkoutSuccess" hidden>
+                <span class="checkout-success-icon">✓</span><h3>Order request received</h3>
+                <p id="checkoutSuccessText">Your pack is reserved for delivery.</p>
+                <button class="btn btn-primary" id="checkoutDone" type="button">Continue shopping</button>
+            </div>
+        </section>
+    </div>
+
+    <!-- ==================== LIVE GS1 QR CODE TRACEABILITY MODAL ==================== -->
+    <div class="qr-modal-backdrop" id="qrModalBackdrop" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.85);backdrop-filter:blur(8px);z-index:11000;align-items:center;justify-content:center;padding:20px;">
+        <div style="background:#FFF;border-radius:20px;max-width:580px;width:100%;padding:32px;position:relative;box-shadow:0 25px 60px rgba(0,0,0,0.5);">
+            <button id="qrModalClose" style="position:absolute;top:18px;right:22px;background:none;border:none;font-size:1.8rem;cursor:pointer;color:#64748B;">&times;</button>
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+                <div style="width:40px;height:40px;background:#DCFCE7;color:#166534;border-radius:50%;display:flex;align-items:center;justify-content:center;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:20px;height:20px;"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <div>
+                    <h3 style="font-family:var(--font-heading);font-size:1.3rem;margin:0;">Verified Farm-to-Fork Digital Passport</h3>
+                    <span style="font-size:0.75rem;color:#64748B;">Serialized GS1 QR Code Verification</span>
+                </div>
+            </div>
+
+            <div style="background:#F8FAFC;border:1px solid #E2E8F0;border-radius:12px;padding:20px;margin-bottom:20px;">
+                <div style="display:flex;justify-content:space-between;border-bottom:1px solid #E2E8F0;padding-bottom:10px;margin-bottom:12px;">
+                    <span style="font-size:0.8rem;color:#64748B;">Batch Lot Code:</span>
+                    <strong style="font-family:var(--font-mono);font-size:0.9rem;color:var(--red-brand);">LOT #AP-2026-B04-098</strong>
+                </div>
+                <div style="font-size:0.85rem;color:#334155;display:flex;flex-direction:column;gap:10px;">
+                    <div style="display:flex;align-items:center;gap:8px;">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#D4A843" stroke-width="2" style="width:16px;height:16px;"><path d="M2 22s5-3 8-7"/><path d="M10 15c-1.5-1.5-1.5-4 0-5.5s4-1.5 5.5 0"/></svg>
+                        <span><strong>Grain Origin:</strong> Khanna APMC Mandi, Punjab (Moisture: 10.4%, Protein: 12.2%)</span>
+                    </div>
+                    <div style="display:flex;align-items:center;gap:8px;">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2" style="width:16px;height:16px;"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                        <span><strong>Chakki Milling:</strong> Baddi Facility, Mill #03 (Cold Stone Ground at 37.8°C)</span>
+                    </div>
+                    <div style="display:flex;align-items:center;gap:8px;">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#0284C7" stroke-width="2" style="width:16px;height:16px;"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                        <span><strong>Overnight Line-Haul:</strong> Truck # HP-12-CT-8921 (Arrived Narela Hub 04:32 AM)</span>
+                    </div>
+                    <div style="display:flex;align-items:center;gap:8px;">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2" style="width:16px;height:16px;"><circle cx="12" cy="14" r="8"/><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="14" x2="15" y2="11"/></svg>
+                        <span><strong>Elapsed Time from Mill Stone to Door:</strong> <span style="color:#059669;font-weight:700;">34 Hours 18 Minutes</span></span>
+                    </div>
+                </div>
+            </div>
+
+            <p style="font-size:0.75rem;color:#64748B;text-align:center;margin:0;">FSSAI Lic. No. 10924011000284 · 100% Tested Preservative-Free & Pure</p>
+        </div>
+    </div>
+
+    <!-- ==================== RECIPE DETAILS MODAL ==================== -->
+    <div class="recipe-modal-backdrop" id="recipeModalBackdrop">
+        <div class="recipe-modal-dialog" role="dialog" aria-modal="true">
+            <button class="recipe-modal-close" id="recipeModalClose">&times;</button>
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;">
+                <span class="eyebrow-pill pill-gold" id="rmFlour">Annapoorna Classic Chakki Atta</span>
+                <span class="freshness-pill" id="rmFibre">11.4g Fibre</span>
+            </div>
+            <h2 id="rmTitle" style="font-family:var(--font-heading);font-size:1.6rem;margin:0 0 8px;color:var(--text-primary);">Recipe Title</h2>
+            <div style="display:flex;gap:16px;color:#6B7280;font-size:0.84rem;margin-bottom:16px;">
+                <span id="rmTime">⏱ 15 Mins Prep</span>
+                <span>•</span>
+                <span id="rmServes">👥 4 Persons</span>
+            </div>
+            <p id="rmDesc" style="color:var(--text-secondary);font-size:0.92rem;line-height:1.6;margin-bottom:20px;">Recipe description goes here.</p>
+            
+            <div style="background:#FFF9E8;border:1px solid rgba(212,168,67,0.3);border-radius:12px;padding:18px;margin-bottom:20px;">
+                <h4 style="margin:0 0 10px;font-family:var(--font-heading);color:#78350F;font-size:0.95rem;">Ingredients Checklist</h4>
+                <ul id="rmIngredientsList" style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:6px;font-size:0.86rem;color:#451A03;"></ul>
+            </div>
+
+            <div style="margin-bottom:20px;">
+                <h4 style="margin:0 0 10px;font-family:var(--font-heading);font-size:1rem;">Step-by-Step Preparation</h4>
+                <ul id="rmStepsList" style="padding-left:18px;margin:0;display:flex;flex-direction:column;gap:10px;font-size:0.88rem;color:#374151;line-height:1.55;"></ul>
+            </div>
+
+            <div style="background:#ECFDF5;border:1px solid rgba(5,150,105,0.25);border-radius:12px;padding:16px;">
+                <strong style="color:#065F46;font-size:0.82rem;text-transform:uppercase;display:block;margin-bottom:4px;">Chef's Fresh Chakki Pro-Tip:</strong>
+                <p id="rmProTip" style="margin:0;font-size:0.84rem;color:#047857;line-height:1.5;"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== AASHIRVAAD-STYLE RICH FMCG FOOTER ==================== -->
+    <footer class="footer-fmcg">
+        <div class="container">
+            <div class="footer-fmcg-grid">
+                <!-- Brand Column -->
+                <div class="footer-brand-col">
+                    <img src="assets/annapoorna-logo.svg" alt="Annapoorna Logo" class="footer-logo">
+                    <span class="footer-tagline-hi">आज का पीसा, आज का आटा · 100% शुद्ध चक्की</span>
+                    <p class="footer-brand-desc">
+                        Annapoorna delivers farm-fresh, cold stone-ground wheat flour directly to urban kitchens within 48 to 72 hours, eliminating the 4–8 week warehouse godown aging of traditional packaged brands.
+                    </p>
+                </div>
+
+                <!-- Products Column -->
+                <div class="footer-col">
+                    <h4>Our Atta Range</h4>
+                    <ul class="footer-links">
+                        <li><a href="#products">Classic Chakki Atta</a></li>
+                        <li><a href="#products">Sampoorna Multigrain</a></li>
+                        <li><a href="#products">Low-GI Care Atta</a></li>
+                        <li><a href="#products">Ancient Millet Mix</a></li>
+                        <li><a href="#products">Organic Sharbati Wheat</a></li>
+                    </ul>
+                </div>
+
+                <!-- Purity & Kitchen -->
+                <div class="footer-col">
+                    <h4>Purity & Kitchen</h4>
+                    <ul class="footer-links">
+                        <li><a href="#purity-advantage">The 4-Step Promise</a></li>
+                        <li><a href="#wellness">Happy Tummy Hub</a></li>
+                        <li><a href="#wellness">Daily Fibre Calculator</a></li>
+                        <li><a href="#recipes">Chef's Master Recipes</a></li>
+                                            </ul>
+                </div>
+
+                <!-- SCM Platform -->
+                <div class="footer-col">
+                    <h4>SCM Platform</h4>
+                    <ul class="footer-links">
+                        <li><a href="#pipeline">5-Stage Freshness Flow</a></li>
+                        <li><a href="#strategy-qa">Strategy &amp; Core SCM Q&amp;A</a></li>
+                        <li><a href="#strategy-qa">Decoupling Point Strategy</a></li>
+                        <li><a href="#network">North India Network Map</a></li>
+                        <li><a href="#dashboard">SCM KPI Simulator</a></li>
+                        <li><a href="#risks">5x5 Risk Severity Matrix</a></li>
+                        <li><a href="#design-lab">Supply Chain Design Lab</a></li>
+                        <li><a href="#credits">About Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Customer Care & Newsletter -->
+                <div class="footer-col">
+                    <h4>Stay Fresh</h4>
+                    <div class="footer-newsletter-box">
+                        <p>Join 45,000+ Indian households receiving stone-fresh flour delivered to their kitchen every week.</p>
+                        <div class="newsletter-input-group">
+                            <input type="email" placeholder="Enter your email" aria-label="Email address">
+                            <button>Join</button>
+                        </div>
+                        <div style="font-size:0.75rem;color:rgba(255,255,255,0.6);margin-top:4px;">
+                            📞 Toll-Free Helpline: 1800-ANNAPOORNA (Mon-Sat 9AM-8PM)
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quality Certifications Strip -->
+            <div class="footer-cert-strip">
+                <div class="cert-pill">
+                    <div class="cert-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div>
+                    <span>FSSAI Certified Unit</span>
+                </div>
+                <div class="cert-pill">
+                    <div class="cert-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v8"/><path d="M8 12h8"/></svg></div>
+                    <span>100% Whole Grain Council</span>
+                </div>
+                <div class="cert-pill">
+                    <div class="cert-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+                    <span>Cold Stone Milled (&lt;38°C)</span>
+                </div>
+                <div class="cert-pill">
+                    <div class="cert-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 12l3 3 7-7"/></svg></div>
+                    <span>Zero Chemical Preservatives</span>
+                </div>
+                <div class="cert-pill">
+                    <div class="cert-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+                    <span>100% Recyclable EVOH Pouches</span>
+                </div>
+            </div>
+
+            <!-- Footer Bottom Copy -->
+            <div class="footer-bottom-copy">
+                <div>
+                    © 2026 Annapoorna Direct-to-Consumer Foods Ltd. Developed for SCM Academic Presentation.
+                </div>
+                <div>
+                    Term 5 MBA Project Submission · Group No. 4 · Aashirvaad (ITC Foods) cited as national benchmark.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js?v=11.7"></script>
+</body>
+</html>

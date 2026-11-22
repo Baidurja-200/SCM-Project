@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 130" width="100%" height="100%">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2B2"/>
+      <stop offset="35%" stop-color="#E5B842"/>
+      <stop offset="70%" stop-color="#D4A843"/>
+      <stop offset="100%" stop-color="#9A6B16"/>
+    </linearGradient>
+    <linearGradient id="goldLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF8D6"/>
+      <stop offset="100%" stop-color="#D4A843"/>
+    </linearGradient>
+    <linearGradient id="redGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B3122B"/>
+      <stop offset="50%" stop-color="#C8102E"/>
+      <stop offset="100%" stop-color="#800A1C"/>
+    </linearGradient>
+    <linearGradient id="ribbonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7B071A"/>
+      <stop offset="20%" stop-color="#B8142D"/>
+      <stop offset="50%" stop-color="#C8102E"/>
+      <stop offset="80%" stop-color="#B8142D"/>
+      <stop offset="100%" stop-color="#7B071A"/>
+    </linearGradient>
+    <filter id="subtleShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <filter id="goldGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.5" result="glow"/>
+      <feComposite in="SourceGraphic" in2="glow" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- ================= CREST ICON (LEFT) ================= -->
+  <g transform="translate(15, 5)">
+    <!-- Sunburst Radiance Glow -->
+    <circle cx="60" cy="58" r="50" fill="url(#goldGrad)" opacity="0.12"/>
+    
+    <!-- Outer Arch Crest Shield -->
+    <path d="M 60 10 C 25 10 16 35 16 65 C 16 95 38 112 60 115 C 82 112 104 95 104 65 C 104 35 95 10 60 10 Z" 
+          fill="url(#redGrad)" stroke="url(#goldGrad)" stroke-width="2.5" filter="url(#subtleShadow)"/>
+    
+    <!-- Inner Fine Gold Filigree Arch -->
+    <path d="M 60 15 C 30 15 22 38 22 65 C 22 90 41 106 60 109 C 79 106 98 90 98 65 C 98 38 90 15 60 15 Z" 
+          fill="none" stroke="url(#goldLight)" stroke-width="0.8" stroke-dasharray="3,1.5" opacity="0.75"/>
+
+    <!-- Morning Sun / Golden Ray Arc -->
+    <path d="M 36 68 A 24 24 0 0 1 84 68 Z" fill="#FFEAA0" opacity="0.35"/>
+    <circle cx="60" cy="68" r="14" fill="url(#goldGrad)" opacity="0.85"/>
+    
+    <!-- Traditional Hand Chakki Mill Stone Silhouette -->
+    <ellipse cx="60" cy="74" rx="20" ry="7" fill="#4A0510" stroke="url(#goldGrad)" stroke-width="1"/>
+    <ellipse cx="60" cy="71" rx="17" ry="5.5" fill="#750B1B" stroke="url(#goldLight)" stroke-width="0.8"/>
+    <circle cx="60" cy="70" r="2.5" fill="url(#goldGrad)"/>
+
+    <!-- Left Golden Wheat Stalk -->
+    <g id="leftWheat" stroke="url(#goldGrad)" stroke-width="1.2" fill="url(#goldLight)">
+      <!-- Main stem -->
+      <path d="M 44 82 Q 35 60 38 32 Q 40 22 45 16" fill="none" stroke-width="1.5" stroke-linecap="round"/>
+      <!-- Grains -->
+      <path d="M 45 16 C 43 14 39 17 41 21 C 43 23 46 20 45 16 Z"/>
+      <path d="M 42 24 C 38 22 34 26 37 30 C 40 32 44 28 42 24 Z"/>
+      <path d="M 45 30 C 48 27 52 30 50 34 C 48 37 44 35 45 30 Z"/>
+      <path d="M 39 34 C 35 33 32 37 35 41 C 38 43 42 39 39 34 Z"/>
+      <path d="M 43 41 C 47 38 51 42 48 46 C 46 48 42 46 43 41 Z"/>
+      <path d="M 37 45 C 33 45 31 49 34 53 C 37 55 41 51 37 45 Z"/>
+      <path d="M 42 52 C 46 49 49 53 47 57 C 45 60 41 57 42 52 Z"/>
+      <!-- Awn whiskers -->
+      <path d="M 45 16 L 44 8 M 41 21 L 34 14 M 37 30 L 28 24 M 35 41 L 26 36" fill="none" stroke-width="0.8"/>
+    </g>
+
+    <!-- Right Golden Wheat Stalk (Symmetrical Mirror) -->
+    <g id="rightWheat" transform="translate(120, 0) scale(-1, 1)" stroke="url(#goldGrad)" stroke-width="1.2" fill="url(#goldLight)">
+      <!-- Main stem -->
+      <path d="M 44 82 Q 35 60 38 32 Q 40 22 45 16" fill="none" stroke-width="1.5" stroke-linecap="round"/>
+      <!-- Grains -->
+      <path d="M 45 16 C 43 14 39 17 41 21 C 43 23 46 20 45 16 Z"/>
+      <path d="M 42 24 C 38 22 34 26 37 30 C 40 32 44 28 42 24 Z"/>
+      <path d="M 45 30 C 48 27 52 30 50 34 C 48 37 44 35 45 30 Z"/>
+      <path d="M 39 34 C 35 33 32 37 35 41 C 38 43 42 39 39 34 Z"/>
+      <path d="M 43 41 C 47 38 51 42 48 46 C 46 48 42 46 43 41 Z"/>
+      <path d="M 37 45 C 33 45 31 49 34 53 C 37 55 41 51 37 45 Z"/>
+      <path d="M 42 52 C 46 49 49 53 47 57 C 45 60 41 57 42 52 Z"/>
+      <!-- Awn whiskers -->
+      <path d="M 45 16 L 44 8 M 41 21 L 34 14 M 37 30 L 28 24 M 35 41 L 26 36" fill="none" stroke-width="0.8"/>
+    </g>
+
+    <!-- Top Star of Quality & Purity -->
+    <path d="M 60 21 L 62.2 26 L 67.5 26.5 L 63.5 30 L 64.7 35 L 60 32.2 L 55.3 35 L 56.5 30 L 52.5 26.5 L 57.8 26 Z" 
+          fill="url(#goldLight)" filter="url(#goldGlow)"/>
+
+    <!-- Small Devanagari Monogram on Shield -->
+    <text x="60" y="54" text-anchor="middle" font-family="'Noto Serif Devanagari', 'Rozha One', Georgia, serif" 
+          font-size="14" font-weight="700" fill="#FFF8E0" letter-spacing="1">अ</text>
+
+    <!-- Miniature Bottom Seal Band -->
+    <rect x="36" y="94" width="48" height="12" rx="3" fill="#FFEAA0" stroke="url(#goldGrad)" stroke-width="0.8"/>
+    <text x="60" y="103" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" 
+          font-size="6.5" font-weight="900" fill="#7B071A" letter-spacing="0.8">100% PURE</text>
+  </g>
+
+  <!-- ================= TYPOGRAPHIC WORDMARK & RIBBON (RIGHT) ================= -->
+  <g transform="translate(136, 12)">
+    <!-- Auspicious Hindi Inscription -->
+    <text x="6" y="24" font-family="'Noto Serif Devanagari', 'Rozha One', Georgia, serif" 
+          font-size="18" font-weight="700" fill="url(#goldGrad)" letter-spacing="2" filter="url(#subtleShadow)">
+      अन्नपूर्णा
+    </text>
+    <text x="110" y="22" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" 
+          font-size="9.5" font-weight="700" fill="#A87A24" letter-spacing="1.5">
+      · शुद्ध चक्की आटा
+    </text>
+
+    <!-- Majestic ANNAPOORNA Wordmark -->
+    <text x="4" y="66" font-family="'Cinzel', 'Playfair Display', 'Times New Roman', Georgia, serif" 
+          font-size="44" font-weight="900" fill="url(#goldGrad)" stroke="#663E0B" stroke-width="1.2" 
+          letter-spacing="3.5" filter="url(#subtleShadow)">
+      ANNAPOORNA
+    </text>
+
+    <!-- Front Highlights for Metallic Emboss -->
+    <text x="4" y="65" font-family="'Cinzel', 'Playfair Display', 'Times New Roman', Georgia, serif" 
+          font-size="44" font-weight="900" fill="url(#goldLight)" letter-spacing="3.5" opacity="0.35">
+      ANNAPOORNA
+    </text>
+
+    <!-- Flowing FMCG Banner Ribbon -->
+    <g transform="translate(0, 76)">
+      <!-- Ribbon Shadow Underlay -->
+      <path d="M 6 18 L 0 25 L 12 25 Z M 354 18 L 360 25 L 348 25 Z" fill="#45030B"/>
+      
+      <!-- Folded Ribbon Tail Left -->
+      <path d="M 4 8 L 18 8 L 18 22 L 4 22 L 10 15 Z" fill="#6B0917" stroke="url(#goldGrad)" stroke-width="0.8"/>
+      <!-- Folded Ribbon Tail Right -->
+      <path d="M 356 8 L 342 8 L 342 22 L 356 22 L 350 15 Z" fill="#6B0917" stroke="url(#goldGrad)" stroke-width="0.8"/>
+      
+      <!-- Main Arch Ribbon Plaque -->
+      <path d="M 14 3 C 80 0 280 0 346 3 C 352 3 354 7 354 14 C 354 21 352 25 346 25 C 280 23 80 23 14 25 C 8 25 6 21 6 14 C 6 7 8 3 14 3 Z" 
+            fill="url(#ribbonGrad)" stroke="url(#goldGrad)" stroke-width="1.4" filter="url(#subtleShadow)"/>
+
+      <!-- Inner Fine Gold Ribbon Border -->
+      <path d="M 18 6 C 82 3 278 3 342 6 C 347 6 349 9 349 14 C 349 19 347 22 342 22 C 278 20 82 20 18 22 C 13 22 11 19 11 14 C 11 9 13 6 18 6 Z" 
+            fill="none" stroke="url(#goldLight)" stroke-width="0.6" stroke-dasharray="4,2" opacity="0.8"/>
+
+      <!-- Left Wheat Mini Flank -->
+      <circle cx="28" cy="14" r="2.5" fill="url(#goldLight)"/>
+      <path d="M 22 14 L 34 14 M 25 11 L 31 17 M 25 17 L 31 11" stroke="url(#goldGrad)" stroke-width="0.8"/>
+
+      <!-- Ribbon Text: 100% SHUDDH CHAKKI ATTA -->
+      <text x="180" y="18" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Montserrat', sans-serif" 
+            font-size="11.5" font-weight="900" fill="#FFF9DF" letter-spacing="2.2" filter="url(#subtleShadow)">
+        100% SHUDDH CHAKKI ATTA
+      </text>
+
+      <!-- Right Wheat Mini Flank -->
+      <circle cx="332" cy="14" r="2.5" fill="url(#goldLight)"/>
+      <path d="M 326 14 L 338 14 M 329 11 L 335 17 M 329 17 L 335 11" stroke="url(#goldGrad)" stroke-width="0.8"/>
+    </g>
+
+    <!-- Sub-Brand Tagline: Milled to Order Freshness -->
+    <g transform="translate(6, 110)">
+      <text x="0" y="0" font-family="'Plus Jakarta Sans', sans-serif" font-size="8.8" font-weight="700" fill="#784F17" letter-spacing="1.4">
+        MILLED TODAY · DIRECT FROM FARM · 0% MAIDA GUARANTEE
+      </text>
+    </g>
+  </g>
+</svg>

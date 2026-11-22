@@ -1,0 +1,26 @@
+# Local design iterations and image crops that are not used by the live site
+/assets/*
+!/assets/annapoorna-emblem.svg
+!/assets/annapoorna-logo.svg
+!/assets/hero-lineup.jpg
+!/assets/pipeline-freshness-01-sourcing.jpg
+!/assets/pipeline-freshness-02-milling.jpg
+!/assets/pipeline-freshness-03-pouching.jpg
+!/assets/pipeline-freshness-04-linehaul.jpg
+!/assets/pipeline-freshness-05-doorstep.jpg
+!/assets/pipeline-stage-01-sourcing.jpg
+!/assets/pipeline-stage-02-milling.jpg
+!/assets/pipeline-stage-03-packaging.jpg
+!/assets/pipeline-stage-05-home.jpg
+!/assets/product-blue-cutout.webp
+!/assets/product-brown-cutout.webp
+!/assets/product-green-cutout.webp
+!/assets/product-red-cutout.webp
+!/assets/quality-lab.jpg
+!/assets/recipe-bhakri.jpg
+!/assets/recipe-halwa.jpg
+!/assets/recipe-laccha.jpg
+!/assets/recipe-missi.jpg
+!/assets/recipe-phulka.jpg
+!/assets/recipe-thepla.jpg
+!/assets/wheat-field-hero.jpg
