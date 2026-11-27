@@ -3558,11 +3558,7 @@ svg { display: block; }
    PROJECT REQUIREMENTS DESIGN LAB
    ========================================================================== */
 .design-lab-section { background:linear-gradient(180deg,#faf7f0 0%,#fffdf8 42%,#f5f1e8 100%); }
-.design-fit-alert { display:grid; grid-template-columns:42px 1fr auto; gap:14px; align-items:center; margin:0 0 30px; padding:18px 20px; border:1px solid rgba(185,112,12,.24); border-radius:16px; background:linear-gradient(110deg,#fff4d5,#fffaf0); box-shadow:0 12px 30px rgba(104,67,13,.06); }
-.design-alert-icon { display:grid; place-items:center; width:38px; height:38px; border-radius:50%; color:#fff; background:linear-gradient(145deg,#e7aa2b,#bb7910); font-weight:900; font-size:1.25rem; }
-.design-fit-alert strong { color:#6d4309; font:800 .96rem var(--font-heading); }
-.design-fit-alert p { margin:3px 0 0; color:#665439; font-size:.82rem; line-height:1.55; }
-.design-fit-alert > a,.design-inline-link { color:var(--red-brand); font-size:.78rem; font-weight:800; white-space:nowrap; }
+.design-inline-link { color:var(--red-brand); font-size:.78rem; font-weight:800; white-space:nowrap; }
 .design-overview-grid { display:grid; grid-template-columns:1.12fr 1fr 1fr; gap:16px; margin:0 0 34px; }
 .design-overview-card { min-width:0; padding:22px; border:1px solid var(--border-card); border-radius:20px; background:rgba(255,255,255,.88); box-shadow:var(--shadow-soft); }
 .design-overview-brand { color:#fff; border-color:rgba(255,216,107,.3); background:radial-gradient(circle at 90% 0%,rgba(255,216,107,.22),transparent 34%),linear-gradient(140deg,#2b1116,#600c20 62%,#8e0b20); }
@@ -3699,8 +3695,6 @@ svg { display: block; }
     .supplier-weight-note { text-align:left; }
 }
 @media (max-width: 760px) {
-    .design-fit-alert { grid-template-columns:36px 1fr; padding:15px; }
-    .design-fit-alert > a { grid-column:2; }
     .design-overview-grid,.demand-planner,.bonus-inventory-card,.frontend-grid,.unit-economics-grid,.project-notes-grid { grid-template-columns:1fr; }
     .design-overview-brand { grid-row:auto; }
     .porter-strip { grid-template-columns:repeat(2,minmax(0,1fr)); }
